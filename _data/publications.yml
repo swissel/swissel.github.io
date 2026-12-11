@@ -1,0 +1,820 @@
+# GENERATED FILE - do not edit by hand.
+# Rebuilt from INSPIRE-HEP by scripts/update_publications.py
+# (runs automatically every week). To add, hide, or flag a paper,
+# edit _data/publications_manual.yml instead.
+# Last updated: 2026-12-11
+
+published:
+- year: 2026
+  title: 'Initial performance of the Radar Echo Telescope for Cosmic Rays: Pathfinder for a next-generation neutrino detector'
+  authors: Radar Echo Telescope Collaboration
+  journal: Phys. Rev. D 114, 082006
+  doi: 10.1103/c2x7-6gq7
+  arxiv: '2409.07511'
+  experiment: RET
+  group_led: false
+- year: 2026
+  title: Observation of In-Ice Askaryan Radiation from High-Energy Cosmic Rays
+  authors: ARA Collaboration
+  journal: Phys. Rev. Lett. 136, 151003
+  doi: 10.1103/xwqy-yzrk
+  arxiv: '2510.21104'
+  experiment: ARA
+  group_led: false
+- year: 2026
+  title: 'Observational strategies for ultrahigh-energy neutrinos: the importance of deep sensitivity for detection and astronomy'
+  authors: K. Kotera, M. Mukhopadhyay, R. Alves Batista, D. Fox, O. Martineau-Huynh, K. Murase, S. Wissel, A. Zeolla
+  journal: JCAP 01, 027
+  doi: 10.1088/1475-7516/2026/01/027
+  arxiv: '2504.08973'
+  experiment: ''
+  group_led: false
+- year: 2026
+  title: 'POEMMA-Balloon with Radio: A multi-messenger, multi-detector balloon payload'
+  authors: PBR Collaboration
+  journal: JCAP 07, 001
+  doi: 10.1088/1475-7516/2026/07/001
+  arxiv: '2601.19997'
+  experiment: PBR
+  group_led: false
+- year: 2026
+  title: Probing the Firn Refractive Index Profile Using Antenna Response
+  authors: RNO-G Collaboration
+  journal: J. Glaciol.
+  doi: 10.1017/jog.2026.10133
+  arxiv: '2504.03862'
+  experiment: RNO-G
+  group_led: false
+- year: 2026
+  title: 'The beamformed trigger of RNO-G: its design and in-field performance'
+  authors: RNO-G Collaboration
+  journal: JINST 21, P09029
+  doi: 10.1088/1748-0221/21/09/P09029
+  arxiv: '2607.24470'
+  experiment: RNO-G
+  group_led: true
+- year: 2026
+  title: The design and flight of the Payload for Ultrahigh Energy Observations (PUEO)
+  authors: PUEO Collaboration
+  journal: JINST 21, P11027
+  doi: 10.1088/1748-0221/21/11/P11027
+  arxiv: '2610.35675'
+  experiment: PUEO
+  group_led: false
+- year: 2025
+  title: A radio-quiet AGN as a candidate counterpart to neutrino event IceCube-200615A
+  authors: F. McBride, N. Schettino, J. D. O'Brien, et al.
+  journal: Mon. Not. Roy. Astron. Soc. 541, 1613
+  doi: 10.1093/mnras/staf1035
+  arxiv: '2506.20064'
+  experiment: ''
+  group_led: false
+- year: 2025
+  title: 'Askaryan Radio Array: searching for the highest energy neutrinos'
+  authors: ARA Collaboration
+  journal: Eur. Phys. J. ST 234, 5065
+  doi: 10.1140/epjs/s11734-025-01708-7
+  arxiv: '2411.01761'
+  experiment: ARA
+  group_led: false
+- year: 2025
+  title: Instrument design and performance of the first seven stations of RNO-G
+  authors: RNO-G Collaboration
+  journal: JINST 20, P04015
+  doi: 10.1088/1748-0221/20/04/P04015
+  arxiv: '2411.12922'
+  experiment: RNO-G
+  group_led: false
+- year: 2025
+  title: Radio emission from airplanes as observed with RNO-G
+  authors: RNO-G Collaboration
+  journal: JINST 20, P11015
+  doi: 10.1088/1748-0221/20/11/P11015
+  arxiv: '2506.17522'
+  experiment: RNO-G
+  group_led: false
+- year: 2025
+  title: Search for the Anomalous Events Detected by ANITA Using the Pierre Auger Observatory
+  authors: Pierre Auger Collaboration
+  journal: Phys. Rev. Lett. 134, 121003
+  doi: 10.1103/PhysRevLett.134.121003
+  arxiv: '2502.04513'
+  experiment: Auger
+  group_led: false
+- year: 2025
+  title: Secondary lepton production, propagation, and interactions
+  authors: A. Cummings, R. Krebs, S. Wissel, J. Alvarez-Muñiz, W. R. Carvalho Jr., A. Romero-Wolf, H. Schoorlemmer, E. Zas
+  journal: Phys. Rev. D 111, 023012
+  doi: 10.1103/PhysRevD.111.023012
+  arxiv: '2311.03646'
+  experiment: ''
+  group_led: true
+- year: 2025
+  title: Sensitivity of BEACON to ultra-high energy diffuse and transient neutrinos
+  authors: A. Zeolla, J. Alvarez-Muñiz, S. Cabana-Freire, et al. (BEACON Collaboration)
+  journal: JCAP 09, 033
+  doi: 10.1088/1475-7516/2025/09/033
+  arxiv: '2504.13271'
+  experiment: BEACON
+  group_led: true
+- year: 2025
+  title: Solar flare observations with the Radio Neutrino Observatory Greenland (RNO-G)
+  authors: RNO-G Collaboration
+  journal: Astropart. Phys. 164, 103024
+  doi: 10.1016/j.astropartphys.2024.103024
+  arxiv: '2404.14995'
+  experiment: RNO-G
+  group_led: false
+- year: 2024
+  title: 'Brief communication: Precision measurement of the index of refraction of deep glacial ice at radio frequencies at Summit Station, Greenland'
+  authors: C. Welling, et al. (RNO-G Collaboration)
+  journal: The Cryosphere 18, 3433
+  doi: 10.5194/tc-18-3433-2024
+  arxiv: '2304.06181'
+  experiment: RNO-G
+  group_led: true
+- year: 2024
+  title: Macroscopic approach to the radar echo scatter from high-energy particle cascades
+  authors: E. Huesca Santiago, K. D. de Vries, P. Allison, et al. (Radar Echo Telescope Collaboration)
+  journal: Phys. Rev. D 109, 083012
+  doi: 10.1103/PhysRevD.109.083012
+  arxiv: '2310.06731'
+  experiment: RET
+  group_led: false
+- year: 2024
+  title: 'Ultrahigh-energy neutrino searches using next-generation gravitational wave detectors at radio neutrino detectors: GRAND, IceCube-Gen2 Radio, and RNO-G'
+  authors: M. Mukhopadhyay, K. Kotera, S. Wissel, K. Murase, S. S. Kimura
+  journal: Phys. Rev. D 110, 063004
+  doi: 10.1103/PhysRevD.110.063004
+  arxiv: '2406.19440'
+  experiment: ''
+  group_led: false
+- year: 2023
+  title: Design and initial performance of the prototype for the BEACON instrument for detection of ultrahigh energy particles
+  authors: D. Southall, C. Deaconu, V. Decoene, et al.
+  journal: Nucl. Instrum. Meth. A 1048, 167889
+  doi: 10.1016/j.nima.2022.167889
+  arxiv: '2206.09660'
+  experiment: BEACON
+  group_led: false
+- year: 2023
+  title: Neutrino propagation in the Earth and emerging charged leptons with nuPyProp
+  authors: D. Garg, S. Patel, M. H. Reno, et al.
+  journal: JCAP 01, 041
+  doi: 10.1088/1475-7516/2023/01/041
+  arxiv: '2209.15581'
+  experiment: ''
+  group_led: false
+- year: 2023
+  title: Prospects for joint cosmic ray and neutrino constraints on the evolution of trans-Greisen-Zatsepin-Kuzmin proton sources
+  authors: M. S. Muzio, M. Unger, S. Wissel
+  journal: Phys. Rev. D 107, 103030
+  doi: 10.1103/PhysRevD.107.103030
+  arxiv: '2303.04170'
+  experiment: ''
+  group_led: false
+- year: 2023
+  title: Search for Gamma-Ray and Neutrino Coincidences Using HAWC and ANTARES Data
+  authors: AMON, ANTARES, and HAWC Collaborations
+  journal: Astrophys. J. 944, 166
+  doi: 10.3847/1538-4357/acafdd
+  arxiv: '2209.13462'
+  experiment: ''
+  group_led: false
+- year: 2023
+  title: 'Snowmass white paper: beyond the standard model effects on neutrino flavor'
+  authors: C. A. Argüelles, G. Barenboim, M. Bustamante, et al.
+  journal: Eur. Phys. J. C 83, 15
+  doi: 10.1140/epjc/s10052-022-11049-7
+  arxiv: '2203.10811'
+  experiment: ''
+  group_led: false
+- year: 2023
+  title: Triboelectric backgrounds to radio-based polar ultra-high energy neutrino (UHEN) experiments
+  authors: J. A. Aguilar, A. Anker, P. Allison, et al.
+  journal: Astropart. Phys. 145, 102790
+  doi: 10.1016/j.astropartphys.2022.102790
+  arxiv: '2103.06079'
+  experiment: ''
+  group_led: false
+- year: 2023
+  title: Using evolutionary algorithms to design antennas with greater sensitivity to ultrahigh energy neutrinos
+  authors: J. Rolla, A. Machtay, A. Patton, et al. (GENETIS Collaboration)
+  journal: Phys. Rev. D 108, 102002
+  doi: 10.1103/PhysRevD.108.102002
+  arxiv: '2112.03246'
+  experiment: ''
+  group_led: false
+- year: 2022
+  title: Analysis of a tau neutrino origin for the near-horizon air shower events observed by the fourth flight of the Antarctic Impulsive Transient Antenna
+  authors: R. Prechelt, S. A. Wissel, A. Romero-Wolf, et al. (ANITA Collaboration)
+  journal: Phys. Rev. D 105, 042001
+  doi: 10.1103/PhysRevD.105.042001
+  arxiv: '2112.07069'
+  experiment: ANITA
+  group_led: false
+- year: 2022
+  title: 'High-energy and ultra-high-energy neutrinos: A Snowmass white paper'
+  authors: M. Ackermann, M. Bustamante, L. Lu, et al.
+  journal: JHEAp 36, 55
+  doi: 10.1016/j.jheap.2022.08.001
+  arxiv: '2203.08096'
+  experiment: ''
+  group_led: false
+- year: 2022
+  title: In situ, broadband measurement of the radio frequency attenuation length at Summit Station, Greenland
+  authors: J. A. Aguilar, P. Allison, J. J. Beatty, et al.
+  journal: J. Glaciol. 68, 1234
+  doi: 10.1017/jog.2022.40
+  arxiv: '2201.07846'
+  experiment: RNO-G
+  group_led: false
+- year: 2022
+  title: Low-threshold ultrahigh-energy neutrino search with the Askaryan Radio Array
+  authors: ARA Collaboration
+  journal: Phys. Rev. D 105, 122006
+  doi: 10.1103/PhysRevD.105.122006
+  arxiv: '2202.07080'
+  experiment: ARA
+  group_led: false
+- year: 2022
+  title: 'Reconstructing the neutrino energy for in-ice radio detectors: A study for the Radio Neutrino Observatory Greenland (RNO-G)'
+  authors: J. A. Aguilar, P. Allison, J. J. Beatty, et al.
+  journal: Eur. Phys. J. C 82, 147
+  doi: 10.1140/epjc/s10052-022-10034-4
+  arxiv: '2107.02604'
+  experiment: RNO-G
+  group_led: false
+- year: 2022
+  title: 'SLAC T-510 experiment for radio emission from particle showers: Detailed simulation study and interpretation'
+  authors: K. Bechtol, K. Belov, K. Borch, et al.
+  journal: Phys. Rev. D 105, 063025
+  doi: 10.1103/PhysRevD.105.063025
+  arxiv: '2111.04334'
+  experiment: ''
+  group_led: false
+- year: 2022
+  title: 'Tau neutrinos in the next decade: from GeV to EeV'
+  authors: R. Mammen Abraham, J. Alvarez-Muñiz, C. A. Argüelles, et al.
+  journal: J. Phys. G 49, 110501
+  doi: 10.1088/1361-6471/ac89d2
+  arxiv: '2203.05591'
+  experiment: ''
+  group_led: false
+- year: 2021
+  title: A search for ultrahigh-energy neutrinos associated with astrophysical sources using the third flight of ANITA
+  authors: ANITA Collaboration
+  journal: JCAP 04, 017
+  doi: 10.1088/1475-7516/2021/04/017
+  arxiv: '2010.02869'
+  experiment: ANITA
+  group_led: false
+- year: 2021
+  title: Design and Sensitivity of the Radio Neutrino Observatory in Greenland (RNO-G)
+  authors: RNO-G Collaboration
+  journal: JINST 16, P03025
+  doi: 10.1088/1748-0221/16/03/P03025
+  arxiv: '2010.12279'
+  experiment: RNO-G
+  group_led: false
+- year: 2021
+  title: Experimental tests of sub-surface reflectors as an explanation for the ANITA anomalous events
+  authors: D. Smith, D. Z. Besson, C. Deaconu, et al.
+  journal: JCAP 04, 016
+  doi: 10.1088/1475-7516/2021/04/016
+  arxiv: '2009.13010'
+  experiment: ''
+  group_led: false
+- year: 2021
+  title: 'IceCube-Gen2: the window to the extreme Universe'
+  authors: IceCube-Gen2 Collaboration
+  journal: J. Phys. G 48, 060501
+  doi: 10.1088/1361-6471/abbd48
+  arxiv: '2008.04323'
+  experiment: IceCube-Gen2
+  group_led: false
+- year: 2021
+  title: Modeling in-ice radio propagation with parabolic equation methods
+  authors: S. Prohira, C. Sbrocco, P. Allison, et al.
+  journal: Phys. Rev. D 103, 103007
+  doi: 10.1103/PhysRevD.103.103007
+  arxiv: '2011.05997'
+  experiment: ''
+  group_led: false
+- year: 2021
+  title: 'The Payload for Ultrahigh Energy Observations (PUEO): a white paper'
+  authors: PUEO Collaboration
+  journal: JINST 16, P08035
+  doi: 10.1088/1748-0221/16/08/P08035
+  arxiv: '2010.02892'
+  experiment: PUEO
+  group_led: false
+- year: 2021
+  title: 'The Radar Echo Telescope for Cosmic Rays: Pathfinder experiment for a next-generation neutrino observatory'
+  authors: Radar Echo Telescope Collaboration
+  journal: Phys. Rev. D 104, 102006
+  doi: 10.1103/PhysRevD.104.102006
+  arxiv: '2104.00459'
+  experiment: RET
+  group_led: false
+- year: 2021
+  title: Unusual Near-Horizon Cosmic-Ray-like Events Observed by ANITA-IV
+  authors: ANITA Collaboration
+  journal: Phys. Rev. Lett. 126, 071103
+  doi: 10.1103/PhysRevLett.126.071103
+  arxiv: '2008.05690'
+  experiment: ANITA
+  group_led: false
+- year: 2020
+  title: Constraints on the diffuse flux of ultrahigh energy neutrinos from four years of Askaryan Radio Array data in two stations
+  authors: ARA Collaboration
+  journal: Phys. Rev. D 102, 043021
+  doi: 10.1103/PhysRevD.102.043021
+  arxiv: '1912.00987'
+  experiment: ARA
+  group_led: false
+- year: 2020
+  title: Long-baseline horizontal radio-frequency transmission through polar ice
+  authors: P. Allison, S. Archambault, J. J. Beatty, et al.
+  journal: JCAP 12, 009
+  doi: 10.1088/1475-7516/2020/12/009
+  arxiv: '1908.10689'
+  experiment: ''
+  group_led: false
+- year: 2020
+  title: 'NuRadioMC: Simulating the radio emission of neutrinos from interaction to detector'
+  authors: C. Glaser, C. Pfendner, D. García-Fernández, et al.
+  journal: Eur. Phys. J. C 80, 77
+  doi: 10.1140/epjc/s10052-020-7612-8
+  arxiv: '1906.01670'
+  experiment: ''
+  group_led: false
+- year: 2020
+  title: Observation of Radar Echoes From High-Energy Particle Cascades
+  authors: S. Prohira, K. D. de Vries, P. Allison, et al.
+  journal: Phys. Rev. Lett. 124, 091101
+  doi: 10.1103/PhysRevLett.124.091101
+  arxiv: '1910.12830'
+  experiment: ''
+  group_led: false
+- year: 2020
+  title: Prospects for high-elevation radio detection of >100 PeV tau neutrinos
+  authors: S. Wissel, A. Romero-Wolf, H. Schoorlemmer, et al.
+  journal: JCAP 11, 065
+  doi: 10.1088/1475-7516/2020/11/065
+  arxiv: '2004.12718'
+  experiment: BEACON
+  group_led: true
+- year: 2019
+  title: Astrophysics Uniquely Enabled by Observations of High-Energy Cosmic Neutrinos
+  authors: M. Ackermann, M. Ahlers, L. Anchordoqui, et al.
+  journal: Bull. Am. Astron. Soc. 51, 185
+  doi: ''
+  arxiv: '1903.04334'
+  experiment: ''
+  group_led: false
+- year: 2019
+  title: Comprehensive analysis of anomalous ANITA events disfavors a diffuse tau-neutrino flux origin
+  authors: A. Romero-Wolf, S. A. Wissel, H. Schoorlemmer, et al.
+  journal: Phys. Rev. D 99, 063011
+  doi: 10.1103/PhysRevD.99.063011
+  arxiv: '1811.07261'
+  experiment: ANITA
+  group_led: false
+- year: 2019
+  title: Constraints on the ultrahigh-energy cosmic neutrino flux from the fourth flight of ANITA
+  authors: ANITA Collaboration
+  journal: Phys. Rev. D 99, 122001
+  doi: 10.1103/PhysRevD.99.122001
+  arxiv: '1902.04005'
+  experiment: ANITA
+  group_led: false
+- year: 2019
+  title: Design and performance of an interferometric trigger array for radio detection of high-energy neutrinos
+  authors: ARA Collaboration
+  journal: Nucl. Instrum. Meth. A 930, 112
+  doi: 10.1016/j.nima.2019.01.067
+  arxiv: '1809.04573'
+  experiment: ARA
+  group_led: false
+- year: 2019
+  title: Fundamental Physics with High-Energy Cosmic Neutrinos
+  authors: M. Ackermann, M. Ahlers, L. Anchordoqui, et al.
+  journal: Bull. Am. Astron. Soc. 51, 215
+  doi: ''
+  arxiv: '1903.04333'
+  experiment: ''
+  group_led: false
+- year: 2019
+  title: 'HiCal 2: An instrument designed for calibration of the ANITA experiment and for Antarctic surface reflectivity measurements'
+  authors: S. Prohira, A. Novikov, D. Z. Besson, et al.
+  journal: Nucl. Instrum. Meth. A 918, 60
+  doi: 10.1016/j.nima.2018.11.092
+  arxiv: '1710.11175'
+  experiment: ANITA
+  group_led: false
+- year: 2019
+  title: Measurement of the real dielectric permittivity ε_r of glacial ice
+  authors: P. Allison, D. Z. Besson, S. Archambault, et al.
+  journal: Astropart. Phys. 108, 63
+  doi: 10.1016/j.astropartphys.2019.01.004
+  arxiv: '1712.03301'
+  experiment: ''
+  group_led: false
+- year: 2019
+  title: Suggestion of Coherent Radio Reflections from an Electron-Beam Induced Particle Cascade
+  authors: S. Prohira, K. D. de Vries, D. Besson, et al.
+  journal: Phys. Rev. D 100, 072003
+  doi: 10.1103/PhysRevD.100.072003
+  arxiv: '1810.09914'
+  experiment: ''
+  group_led: false
+- year: 2019
+  title: The simulation of the sensitivity of the Antarctic Impulsive Transient Antenna (ANITA) to Askaryan radiation from cosmogenic neutrinos interacting in the Antarctic Ice
+  authors: ANITA Collaboration
+  journal: JINST 14, P08011
+  doi: 10.1088/1748-0221/14/08/P08011
+  arxiv: '1903.11043'
+  experiment: ANITA
+  group_led: false
+- year: 2018
+  title: Antarctic surface reflectivity calculations and measurements from the ANITA-4 and HiCal-2 experiments
+  authors: S. Prohira, A. Novikov, P. Dasgupta, et al.
+  journal: Phys. Rev. D 98, 042004
+  doi: 10.1103/PhysRevD.98.042004
+  arxiv: '1801.08909'
+  experiment: ANITA
+  group_led: false
+- year: 2018
+  title: Constraints on the diffuse high-energy neutrino flux from the third flight of ANITA
+  authors: ANITA Collaboration
+  journal: Phys. Rev. D 98, 022001
+  doi: 10.1103/PhysRevD.98.022001
+  arxiv: '1803.02719'
+  experiment: ANITA
+  group_led: false
+- year: 2018
+  title: Dynamic tunable notch filters for the Antarctic Impulsive Transient Antenna (ANITA)
+  authors: ANITA Collaboration
+  journal: Nucl. Instrum. Meth. A 894, 47
+  doi: 10.1016/j.nima.2018.03.059
+  arxiv: '1709.04536'
+  experiment: ANITA
+  group_led: false
+- year: 2018
+  title: Measurement of the Iron Spectrum in Cosmic Rays by VERITAS
+  authors: VERITAS Collaboration
+  journal: Phys. Rev. D 98, 022009
+  doi: 10.1103/PhysRevD.98.022009
+  arxiv: '1807.08010'
+  experiment: VERITAS
+  group_led: false
+- year: 2018
+  title: Measurements and Modeling of Near-Surface Radio Propagation in Glacial Ice and Implications for Neutrino Experiments
+  authors: C. Deaconu, A. G. Vieregg, S. A. Wissel, et al.
+  journal: Phys. Rev. D 98, 043010
+  doi: 10.1103/PhysRevD.98.043010
+  arxiv: '1805.12576'
+  experiment: ''
+  group_led: false
+- year: 2018
+  title: Observation of an Unusual Upward-going Cosmic-ray-like Event in the Third Flight of ANITA
+  authors: ANITA Collaboration
+  journal: Phys. Rev. Lett. 121, 161102
+  doi: 10.1103/PhysRevLett.121.161102
+  arxiv: '1803.05088'
+  experiment: ANITA
+  group_led: false
+- year: 2018
+  title: Picosecond timing of Microwave Cherenkov Impulses from High-Energy Particle Showers Using Dielectric-loaded Waveguides
+  authors: P. W. Gorham, J. Bynes, B. Fox, et al.
+  journal: Phys. Rev. Accel. Beams 21, 072901
+  doi: 10.1103/PhysRevAccelBeams.21.072901
+  arxiv: '1708.01798'
+  experiment: ''
+  group_led: false
+- year: 2017
+  title: Antarctic Surface Reflectivity Measurements from the ANITA-3 and HiCal-1 Experiments
+  authors: ANITA Collaboration
+  journal: J. Astron. Instrum. 06, 1740002
+  doi: 10.1142/S2251171717400025
+  arxiv: '1703.00415'
+  experiment: ANITA
+  group_led: false
+- year: 2017
+  title: Development Toward a Ground-Based Interferometric Phased Array for Radio Detection of High Energy Neutrinos
+  authors: J. Avva, K. Bechtol, T. Chesebro, et al.
+  journal: Nucl. Instrum. Meth. A 869, 46
+  doi: 10.1016/j.nima.2017.07.009
+  arxiv: '1605.03525'
+  experiment: ''
+  group_led: false
+- year: 2016
+  title: A lower bound on the number of cosmic ray events required to measure source catalogue correlations
+  authors: M. Dolci, A. Romero-Wolf, S. Wissel
+  journal: JCAP 10, 028
+  doi: 10.1088/1475-7516/2016/10/028
+  arxiv: '1509.04356'
+  experiment: ''
+  group_led: false
+- year: 2016
+  title: Accelerator measurements of magnetically-induced radio emission from particle cascades with applications to cosmic-ray air showers
+  authors: K. Belov, K. Mulrey, A. Romero-Wolf, S. A. Wissel, et al. (T-510 Collaboration)
+  journal: Phys. Rev. Lett. 116, 141103
+  doi: 10.1103/PhysRevLett.116.141103
+  arxiv: '1507.07296'
+  experiment: ''
+  group_led: false
+- year: 2016
+  title: Characteristics of Four Upward-pointing Cosmic-ray-like Events Observed with ANITA
+  authors: ANITA Collaboration
+  journal: Phys. Rev. Lett. 117, 071101
+  doi: 10.1103/PhysRevLett.117.071101
+  arxiv: '1603.05218'
+  experiment: ANITA
+  group_led: false
+- year: 2016
+  title: Energy and Flux Measurements of Ultra-High Energy Cosmic Rays Observed During the First ANITA Flight
+  authors: H. Schoorlemmer, K. Belov, A. Romero-Wolf, et al.
+  journal: Astropart. Phys. 77, 32
+  doi: 10.1016/j.astropartphys.2016.01.001
+  arxiv: '1506.05396'
+  experiment: ANITA
+  group_led: false
+- year: 2014
+  title: Observation of Markarian 421 in TeV gamma rays over a 14-year time span
+  authors: VERITAS Collaboration
+  journal: Astropart. Phys. 54, 1
+  doi: 10.1016/j.astropartphys.2013.10.004
+  arxiv: '1310.8150'
+  experiment: VERITAS
+  group_led: false
+- year: 2013
+  title: The use of DC glow discharges as undergraduate educational tools
+  authors: S. A. Wissel, A. Zwicker, J. Ross, S. Gershman
+  journal: Am. J. Phys. 81, 663
+  doi: 10.1119/1.4811435
+  arxiv: ''
+  experiment: ''
+  group_led: true
+- year: 2011
+  title: Multi-wavelength Observations of the Flaring Gamma-ray Blazar 3C 66A in 2008 October
+  authors: VERITAS and Fermi-LAT Collaborations
+  journal: Astrophys. J. 726, 43
+  doi: 10.1088/0004-637X/726/1/43
+  arxiv: '1011.1053'
+  experiment: VERITAS
+  group_led: false
+- year: 2011
+  title: Multiwavelength Observations of the VHE Blazar 1ES 2344+514
+  authors: VERITAS Collaboration
+  journal: Astrophys. J. 738, 169
+  doi: 10.1088/0004-637X/738/2/169
+  arxiv: '1106.4594'
+  experiment: VERITAS
+  group_led: false
+- year: 2011
+  title: TeV and Multi-wavelength Observations of Mrk 421 in 2006-2008
+  authors: VERITAS Collaboration
+  journal: Astrophys. J. 738, 25
+  doi: 10.1088/0004-637X/738/1/25
+  arxiv: '1106.1210'
+  experiment: VERITAS
+  group_led: false
+- year: 2011
+  title: The Track Imaging Cerenkov Experiment
+  authors: S. A. Wissel, K. Byrum, J. D. Cunningham, et al.
+  journal: Nucl. Instrum. Meth. A 659, 175
+  doi: 10.1016/j.nima.2011.07.016
+  arxiv: '1107.3272'
+  experiment: ''
+  group_led: true
+- year: 2010
+  title: Discovery of very high energy gamma rays from PKS 1424+240 and multiwavelength constraints on its redshift
+  authors: VERITAS and Fermi-LAT Collaborations
+  journal: Astrophys. J. Lett. 708, L100
+  doi: 10.1088/2041-8205/708/2/L100
+  arxiv: '0912.0730'
+  experiment: VERITAS
+  group_led: false
+- year: 2010
+  title: Discovery of VHE gamma-ray emission from the SNR G54.1+0.3
+  authors: VERITAS Collaboration
+  journal: Astrophys. J. Lett. 719, L69
+  doi: 10.1088/2041-8205/719/1/L69
+  arxiv: '1005.0032'
+  experiment: VERITAS
+  group_led: false
+- year: 2010
+  title: Observations of the shell-type SNR Cassiopeia A at TeV energies with VERITAS
+  authors: VERITAS Collaboration
+  journal: Astrophys. J. 714, 163
+  doi: 10.1088/0004-637X/714/1/163
+  arxiv: '1002.2974'
+  experiment: VERITAS
+  group_led: false
+- year: 2010
+  title: The Discovery of gamma-Ray Emission From The Blazar RGB J0710+591
+  authors: VERITAS Collaboration
+  journal: Astrophys. J. Lett. 715, L49
+  doi: 10.1088/2041-8205/715/1/L49
+  arxiv: '1005.0041'
+  experiment: VERITAS
+  group_led: false
+- year: 2010
+  title: VERITAS 2008-2009 monitoring of the variable gamma-ray source M87
+  authors: VERITAS Collaboration
+  journal: Astrophys. J. 716, 819
+  doi: 10.1088/0004-637X/716/1/819
+  arxiv: '1005.0367'
+  experiment: VERITAS
+  group_led: false
+- year: 2010
+  title: VERITAS Search for VHE Gamma-ray Emission from Dwarf Spheroidal Galaxies
+  authors: VERITAS Collaboration
+  journal: Astrophys. J. 720, 1174
+  doi: 10.1088/0004-637X/720/2/1174
+  arxiv: '1006.5955'
+  experiment: VERITAS
+  group_led: false
+- year: 2009
+  title: A connection between star formation activity and cosmic rays in the starburst galaxy M 82
+  authors: VERITAS Collaboration
+  journal: Nature 462, 770
+  doi: 10.1038/nature08557
+  arxiv: '0911.0873'
+  experiment: VERITAS
+  group_led: false
+- year: 2009
+  title: Detection of Extended VHE Gamma Ray Emission from G106.3+2.7 with VERITAS
+  authors: VERITAS Collaboration
+  journal: Astrophys. J. Lett. 703, L6
+  doi: 10.1088/0004-637X/703/1/L6
+  arxiv: '0911.4695'
+  experiment: VERITAS
+  group_led: false
+- year: 2009
+  title: Discovery of Very High-Energy Gamma-Ray Radiation from the BL Lac 1ES 0806+524
+  authors: VERITAS Collaboration
+  journal: Astrophys. J. Lett. 690, L126
+  doi: 10.1088/0004-637X/690/2/L126
+  arxiv: '0812.0978'
+  experiment: VERITAS
+  group_led: false
+- year: 2009
+  title: Evidence for long-term Gamma-ray and X-ray variability from the unidentified TeV source HESS J0632+057
+  authors: VERITAS Collaboration
+  journal: Astrophys. J. Lett. 698, L94
+  doi: 10.1088/0004-637X/698/2/L94
+  arxiv: '0905.3139'
+  experiment: VERITAS
+  group_led: false
+- year: 2009
+  title: Multiwavelength observations of a TeV-Flare from W Comae
+  authors: VERITAS and AGILE Collaborations
+  journal: Astrophys. J. 707, 612
+  doi: 10.1088/0004-637X/707/1/612
+  arxiv: '0910.3750'
+  experiment: VERITAS
+  group_led: false
+- year: 2009
+  title: Multiwavelength Observations of LS I +61 303 with VERITAS, Swift and RXTE
+  authors: VERITAS Collaboration
+  journal: Astrophys. J. 700, 1034
+  doi: 10.1088/0004-637X/700/2/1034
+  arxiv: '0904.4422'
+  experiment: VERITAS
+  group_led: false
+- year: 2009
+  title: Observation of Extended VHE Emission from the Supernova Remnant IC 443 with VERITAS
+  authors: VERITAS Collaboration
+  journal: Astrophys. J. Lett. 698, L133
+  doi: 10.1088/0004-637X/698/2/L133
+  arxiv: '0905.3291'
+  experiment: VERITAS
+  group_led: false
+- year: 2009
+  title: Radio Imaging of the Very-High-Energy Gamma-Ray Emission Region in the Central Engine of a Radio Galaxy
+  authors: VERITAS, H.E.S.S., and MAGIC Collaborations, and the VLBA 43 GHz M87 Monitoring Team
+  journal: Science 325, 444
+  doi: 10.1126/science.1175406
+  arxiv: '0908.0511'
+  experiment: VERITAS
+  group_led: false
+- year: 2009
+  title: Simultaneous Multiwavelength Observations of Markarian 421 During Outburst
+  authors: VERITAS and MAGIC Collaborations
+  journal: Astrophys. J. 703, 169
+  doi: 10.1088/0004-637X/703/1/169
+  arxiv: '0907.3923'
+  experiment: VERITAS
+  group_led: false
+- year: 2009
+  title: The June 2008 flare of Markarian 421 from optical to TeV energies
+  authors: AGILE and VERITAS Collaborations
+  journal: Astrophys. J. Lett. 691, L13
+  doi: 10.1088/0004-637X/691/1/L13
+  arxiv: '0812.1500'
+  experiment: VERITAS
+  group_led: false
+- year: 2009
+  title: VERITAS Observations of a Very High Energy Gamma-ray Flare from the Blazar 3C 66A
+  authors: VERITAS Collaboration
+  journal: Astrophys. J. Lett. 693, L104
+  doi: 10.1088/0004-637X/693/2/L104
+  arxiv: '0901.4527'
+  experiment: VERITAS
+  group_led: false
+- year: 2009
+  title: VERITAS Upper Limit on the VHE Emission from the Radio Galaxy NGC 1275
+  authors: VERITAS and Fermi-LAT Collaborations
+  journal: Astrophys. J. Lett. 706, L275
+  doi: 10.1088/0004-637X/706/2/L275
+  arxiv: '0911.0740'
+  experiment: VERITAS
+  group_led: false
+- year: 2008
+  title: Observation of gamma-ray emission from the galaxy M87 above 250 GeV with VERITAS
+  authors: VERITAS Collaboration
+  journal: Astrophys. J. 679, 397
+  doi: 10.1086/587458
+  arxiv: '0802.1951'
+  experiment: VERITAS
+  group_led: false
+- year: 2008
+  title: VERITAS Discovery of >200 GeV Gamma-ray Emission from the Intermediate-frequency-peaked BL Lac Object W Comae
+  authors: VERITAS Collaboration
+  journal: Astrophys. J. Lett. 684, L73
+  doi: 10.1086/592244
+  arxiv: '0808.0889'
+  experiment: VERITAS
+  group_led: false
+- year: 2008
+  title: VERITAS Observations of the gamma-Ray Binary LS I +61 303
+  authors: VERITAS Collaboration
+  journal: Astrophys. J. 679, 1427
+  doi: 10.1086/587736
+  arxiv: '0802.2363'
+  experiment: VERITAS
+  group_led: false
+preprints:
+- year: 2026
+  title: A data-driven absolute amplitude calibration for the Radio Neutrino Observatory Greenland (RNO-G)
+  authors: RNO-G Collaboration
+  arxiv: '2611.30977'
+  experiment: RNO-G
+  group_led: false
+- year: 2026
+  title: New Constraints on the Ultrahigh Energy Neutrino Flux from the First Array-Wide Search with the Askaryan Radio Array
+  authors: ARA Collaboration
+  arxiv: '2611.14350'
+  experiment: ARA
+  group_led: false
+- year: 2026
+  title: Analysis Methodology of the Search for Ultrahigh Energy Neutrinos in 10.6 Years of Askaryan Radio Array Data
+  authors: ARA Collaboration
+  arxiv: '2611.14354'
+  experiment: ARA
+  group_led: false
+- year: 2026
+  title: PBR sensitivity to boosted dark matter explanation for the KM3-230213A event
+  authors: M. H. Reno, T. Venters, M. Abrate, et al.
+  arxiv: '2610.29942'
+  experiment: PBR
+  group_led: false
+- year: 2026
+  title: Cosmic Ray Observations using Coincident Scintillator and Radio Signals with the Beamforming Elevated Array for COsmic Neutrinos (BEACON)
+  authors: Z. Martin, J. Hinkel, K. Perna, et al. (BEACON Collaboration)
+  arxiv: '2610.29923'
+  experiment: BEACON
+  group_led: false
+- year: 2026
+  title: Low-energy antinuclei measurements for background-free indirect dark matter searches and PBH signatures
+  authors: T. Aramaki, I. Cholis, P. von Doetinchem, et al.
+  arxiv: '2608.27787'
+  experiment: ''
+  group_led: false
+- year: 2026
+  title: Simulation of combined radio and radar signals at the Radar Echo Telescope for Cosmic Rays
+  authors: K. Nivedita, I. Loudon, J. Loonen, et al.
+  arxiv: '2607.24955'
+  experiment: RET
+  group_led: false
+- year: 2026
+  title: Trigger system for the Payload for Ultrahigh Energy Observations (PUEO) balloon-borne neutrino detector
+  authors: PUEO Collaboration
+  arxiv: '2607.05285'
+  experiment: PUEO
+  group_led: false
+- year: 2026
+  title: Sensitivity of the As-Built Askaryan Radio Array to Ultra-High Energy Neutrinos
+  authors: ARA Collaboration
+  arxiv: '2605.04268'
+  experiment: ARA
+  group_led: false
+- year: 2025
+  title: First Ultra High Energy Neutrino Search with a Hybrid Phased and Traditional Detector in the Askaryan Radio Array
+  authors: ARA Collaboration
+  arxiv: '2508.05973'
+  experiment: ARA
+  group_led: false

@@ -1,0 +1,11 @@
+{% assign p = include.person %}
+<div class="wl-person">
+  {% if p.photo %}
+    <img class="wl-person__photo" src="{{ p.photo | relative_url }}" alt="{{ p.name }}" loading="lazy">
+  {% else %}
+    {% assign parts = p.name | split: " " %}
+    <div class="wl-person__photo wl-person__initials" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</div>
+  {% endif %}
+  <div class="wl-person__name">{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</div>
+  {% if p.title %}<div class="wl-person__title">{{ p.title }}</div>{% endif %}
+</div>

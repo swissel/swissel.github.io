@@ -20,7 +20,7 @@ locale                   : "en-US"
 title                    : "Wissel Lab"
 title_separator          : "-"
 name                     : &name "Stephanie Wissel"
-description              : &description "Website for Neutrino Astroparticle Physics Lab at Penn State"
+description              : &description "The Wissel Lab at Penn State: radio detection of ultra-high-energy neutrinos and cosmic rays"
 url                      : https://swissel.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "swissel/swissel.github.io"
@@ -90,7 +90,7 @@ analytics:
 author:
   name             : "Stephanie Wissel"
   avatar           : "assets/images/profile.jpg"
-  bio              : "Assistant professor in physics"
+  bio              : "Associate Professor of Physics and of Astronomy & Astrophysics"
   location         : "Penn State"
   employer         :
   googlescholar    : "https://scholar.google.com/citations?user=RZAmpswAAAAJ&hl=en"
@@ -128,6 +128,10 @@ include:
   - _pages
   - files
 exclude:
+  - scripts
+  - README.md
+  - vendor
+  - Gemfile.lock
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -178,19 +182,6 @@ kramdown:
 
 
 # Collections
-collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
-  publications:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
-    output: true
-    permalink: /:collection/:path/
 
 
 # Defaults
@@ -202,10 +193,10 @@ defaults:
     values:
       layout: single
       author_profile: true
-      read_time: true
-      comments: true
+      read_time: false
+      comments: false
       share: true
-      related: true
+      related: false
   # _pages
   - scope:
       path: ""
@@ -213,41 +204,6 @@ defaults:
     values:
       layout: single
       author_profile: true
-  # _teaching
-  - scope:
-      path: ""
-      type: teaching
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _publications
-  - scope:
-      path: ""
-      type: publications
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _portfolio
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comment: true
-  # _talks
-  - scope:
-      path: ""
-      type: talks
-    values:
-      layout: talk
-      author_profile: true
-      share: true
 
 # Sass/SCSS
 sass:
@@ -256,10 +212,10 @@ sass:
 
 
 # Outputting
-permalink: /:categories/:title/
+permalink: /news/:year/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: America/New_York # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins

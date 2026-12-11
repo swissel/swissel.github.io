@@ -1,0 +1,20 @@
+<!-- Renders _data/experiments.yml. Edit that file, not this one. -->
+<div class="wl-experiments">
+  {% for x in site.data.experiments %}
+  <article class="wl-exp{% unless x.image %} wl-exp--noimg{% endunless %}" id="{{ x.name | slugify }}">
+    {% if x.image %}
+    <div class="wl-exp__img">
+      <img src="{{ x.image | relative_url }}" alt="{{ x.image_alt | default: x.name }}" loading="lazy">
+    </div>
+    {% endif %}
+    <div class="wl-exp__body">
+      <h3 class="wl-exp__title">
+        {% if x.url %}<a href="{{ x.url }}">{{ x.name }}</a>{% else %}{{ x.name }}{% endif %}
+        <span class="wl-exp__full">{{ x.full_name }}</span>
+      </h3>
+      {% if x.status %}<p class="wl-exp__status">{{ x.status }}</p>{% endif %}
+      {{ x.summary | markdownify }}
+    </div>
+  </article>
+  {% endfor %}
+</div>

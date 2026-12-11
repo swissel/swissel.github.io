@@ -2,7 +2,7 @@
 layout: single
 title:  NASA Newsletter
 date:   2017-12-15 08:00:00 -0800
-categories: NASA publications 
+tags: [NASA, outreach] 
 ---
 
 I wrote a newsletter on the neutrino view of high-energy astrophysics for the [NASA Physics of the Cosmos][pcos] [Newsletter][news]. 

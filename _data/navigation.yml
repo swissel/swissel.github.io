@@ -1,25 +1,14 @@
-# main links
+# Top menu. Add, remove, or reorder entries here.
 main:
-  - title: "About"
-    url: /about/
-
+  - title: "Research"
+    url: /
+  - title: "People"
+    url: /people/
   - title: "Publications"
     url: /publications/
-
-  #- title: "Talks"
-  #  url: /talks/    
-
-  #- title: "Teaching"
-  #  url: /teaching/    
-    
-  #- title: "Portfolio"
-  #  url: /portfolio/
-        
-  #- title: "Blog Posts"
-  #  url: /year-archive/
-    
+  - title: "News"
+    url: /news/
+  - title: "About"
+    url: /about/
   - title: "CV"
     url: /cv/
-    
-  #- title: "Guide"
-  #  url: /markdown/
