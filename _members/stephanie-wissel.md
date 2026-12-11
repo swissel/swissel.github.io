@@ -2,8 +2,7 @@
 name: Stephanie Wissel
 image: assets/images/profile.jpg
 role: principal-investigator
-description: Associate Professor of Physics and of Astronomy & Astrophysics
-affiliation: Penn State
+description: Associate Professor
 aliases:
   - S. Wissel
   - S. A. Wissel

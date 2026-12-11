@@ -86,8 +86,14 @@ def initials(full_name):
     if "," not in full_name:
         return full_name.strip()
     last, first = [s.strip() for s in full_name.split(",", 1)]
-    parts = [p for p in re.split(r"[\s.\-]+", first) if p]
-    return " ".join(p[0] + "." for p in parts) + " " + last if parts else last
+    suffix = ""
+    match = re.search(r",?\s*\b(Jr|Sr|II|III|IV)\.?$", first)
+    if match:
+        suffix = " " + match.group(1) + ("." if match.group(1) in ("Jr", "Sr") else "")
+        first = first[: match.start()]
+    parts = [p for p in re.split(r"[\s.,\-]+", first) if p]
+    name = " ".join(p[0] + "." for p in parts) + " " + last if parts else last
+    return name + suffix
 
 
 def format_authors(names, count, collab):
@@ -105,6 +111,20 @@ def format_journal(info):
     page = info.get("artid") or info.get("page_start") or ""
     ref = f"{title} {volume}".strip()
     return f"{ref}, {page}" if page else ref
+
+
+def full_date(value, issue=""):
+    """pad partial dates ('2026', '2026-09') to YYYY-MM-DD for sorting"""
+    parts = str(value).split("-")
+    if not parts[0].isdigit():
+        return ""
+    if len(parts) == 1:
+        month = issue if str(issue).isdigit() and 1 <= int(issue) <= 12 else "1"
+        parts.append(str(month))
+    if len(parts) == 2:
+        parts.append("1")
+    year, month, day = (int(p) for p in parts[:3])
+    return f"{year:04d}-{month:02d}-{day:02d}"
 
 
 def main(entry):
@@ -160,8 +180,9 @@ def main(entry):
             if not d["value"].startswith("10.48550")
         ]
         earliest = get_safe(record, "earliest_date", "")
-        published_date = get_safe(record, "imprints.0.date", "") or (
-            f"{info['year']}-01-01" if info.get("year") else earliest
+        published_date = full_date(
+            get_safe(record, "imprints.0.date", "") or str(info.get("year", "")) or earliest,
+            info.get("journal_issue", ""),
         )
 
         if get_safe(record, "refereed", False) and info:

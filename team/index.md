@@ -20,9 +20,20 @@ uncomment the figure below.
 {% include section.html %}
 
 {% include list.html data="members" component="portrait" filter="role == 'principal-investigator'" %}
+
+## Research Faculty
+
 {% include list.html data="members" component="portrait" filter="role == 'research-faculty'" %}
+
+## Postdoctoral Researchers
+
 {% include list.html data="members" component="portrait" filter="role == 'postdoc'" %}
+
+## Graduate Students
+
 {% include list.html data="members" component="portrait" filter="role == 'phd'" %}
+
+{% comment %} Add an "## Undergraduate Researchers" heading here when there are undergrads (role: undergrad). {% endcomment %}
 {% include list.html data="members" component="portrait" filter="role == 'undergrad'" %}
 
 {% include section.html %}

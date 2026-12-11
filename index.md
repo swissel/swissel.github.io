@@ -1,9 +1,7 @@
 ---
 ---
 
-# Wissel Lab
-
-**Radio detection of the highest-energy neutrinos in the universe · Penn State**
+## Radio detection of the highest-energy neutrinos in the universe
 
 Neutrinos are the ideal messengers of the extreme universe. Weakly interacting and
 uncharged, they propagate undeterred and unabsorbed through the universe, pointing
