@@ -7,6 +7,7 @@ aliases:
   - S. Wissel
   - S. A. Wissel
 links:
+  email: wissel@psu.edu
   orcid: 0000-0003-0569-6978
   google-scholar: RZAmpswAAAAJ
   github: swissel

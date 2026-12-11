@@ -24,10 +24,7 @@ Penn State, testing it in the field, and installing it in the mountains of San J
 province, Argentina. You'll also be working alongside our partners in France, Spain,
 and Argentina.
 
-{% comment %}
-Add an email button by uncommenting this and filling in the address:
-{% include button.html type="email" text="you@psu.edu" link="you@psu.edu" %}
-{% endcomment %}
+{% include button.html type="email" text="wissel@psu.edu" link="wissel@psu.edu" %}
 
 {%
   include button.html
