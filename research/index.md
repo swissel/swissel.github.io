@@ -14,7 +14,7 @@ Refereed journal articles and recent preprints. See [INSPIRE-HEP](https://inspir
 
 {% include section.html %}
 
-## Led by our group
+## Papers our group led or played a major role in
 
 {% include list.html data="citations" component="citation" style="rich" filter="tags and tags.include?('group-led')" %}
 

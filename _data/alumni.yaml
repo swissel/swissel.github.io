@@ -4,19 +4,19 @@
 # INSPIRE-HEP ("Last, First"); papers they first-authored are tagged group-led.
 - name: Marco Muzio
   type: postdoc
-  years: 2022–2025
+  years: 2021–2024
   next: John Bahcall Fellow, WIPAC, University of Wisconsin–Madison
   url: https://wipac.wisc.edu/member/muzio-marco
   inspire: Muzio, Marco Stein
 - name: Valentin Decoene
   type: postdoc
-  years: 2021–2023
-  next: Faculty, SUBATECH, Nantes
+  years: 2021–2022
+  next: Faculty, SUBATECH and Nantes Université
   url: https://inspirehep.net/authors?q=Valentin%20Decoene
   inspire: Decoene, Valentin
 - name: Kaeli Hughes
   type: postdoc
-  years: '2022'
+  years: 2022–2023
   next: Assistant Professor, The Ohio State University
   url: https://physics.osu.edu/people/hughes.525
   inspire: Hughes, Kaeli
@@ -25,6 +25,9 @@
   years: Ph.D. 2026
   url: https://igc.psu.edu/people/bio/blh5615/
   inspire: Hendricks, Bryan
+- name: Hannah Grzybowski
+  type: other
+  years: 2023–2025
 - name: Andrew Zeolla
   type: phd
   years: Ph.D. 2025
