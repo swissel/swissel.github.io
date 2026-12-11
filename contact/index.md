@@ -7,14 +7,15 @@ nav:
 
 # {% include icon.html icon="fa-regular fa-envelope" %}Contact
 
-The Wissel Lab is part of the
+We're based at Penn State in the
 [Department of Physics](https://science.psu.edu/physics) and the
-[Department of Astronomy & Astrophysics](https://science.psu.edu/astro) at
-Penn State, and the
-[Institute for Gravitation and the Cosmos](https://www.igc.psu.edu/).
+[Department of Astronomy & Astrophysics](https://science.psu.edu/astro), and we're
+part of the [Institute for Gravitation and the Cosmos](https://www.igc.psu.edu/).
 
-Prospective graduate students and postdocs interested in radio detection of
-neutrinos and cosmic rays are welcome to get in touch.
+**Thinking about joining us?** We're always happy to hear from prospective graduate
+students, postdocs, and Penn State undergraduates who are curious about neutrinos,
+cosmic rays, building instruments, or fieldwork in Greenland and Antarctica. Drop us
+a note and tell us a little about what interests you.
 
 {% comment %}
 Add an email button by uncommenting this and filling in the address:

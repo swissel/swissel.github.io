@@ -9,6 +9,9 @@ redirect_from:
 
 # {% include icon.html icon="fa-solid fa-users" %}Team
 
+We're physicists, engineers, and students who like building things and taking them
+to some of the coldest places on Earth. Click on anyone to learn more about them.
+
 {% comment %}
 To show a group photo, upload it (e.g. assets/images/people/group.jpg) and
 uncomment the figure below.

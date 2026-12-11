@@ -1,19 +1,22 @@
 ---
 ---
 
-## Radio detection of the highest-energy neutrinos in the universe
+## Listening for the universe's most energetic particles
 
-Neutrinos are the ideal messengers of the extreme universe. Weakly interacting and
-uncharged, they propagate undeterred and unabsorbed through the universe, pointing
-straight back to the most powerful particle accelerators in nature. At the highest
-energies, above 10 PeV, they are also exceedingly rare, so catching them requires
-detectors far larger than anything we can build from scratch.
+Somewhere out there, nature is accelerating particles to energies millions of times
+beyond anything we can reach on Earth, and we still don't know where or how.
+Neutrinos might tell us. Weakly interacting and uncharged, they propagate undeterred
+and unabsorbed through the universe, so they point straight back to where they came
+from. The catch: at the highest energies they are incredibly rare. To catch even a
+handful, you need a detector the size of a mountain range or an ice sheet.
 
-Our group uses radio techniques to turn natural targets into neutrino telescopes.
-When a neutrino or cosmic ray starts a particle shower in ice or air, it emits a
-nanosecond flash of radio waves. Because ice and air are transparent to radio, we can
-watch enormous volumes of the Greenland and Antarctic ice sheets, and whole mountain
-valleys, with sparse arrays of antennas on the ground, in the ice, and on balloons.
+So that's what we use. When a neutrino smashes into ice or rock, it makes a brief
+flash of radio waves, and radio travels a long way through ice and air. That lets us
+listen to huge natural volumes with antennas buried in the Greenland ice sheet,
+perched on mountaintops, and flown on balloons high above Antarctica.
+
+Want to know more? Take a look at our experiments below, read the latest news from
+the field, or [get in touch]({{ "contact" | relative_url }}) if you'd like to join us.
 
 {% include section.html %}
 
@@ -55,8 +58,9 @@ valleys, with sparse arrays of antennas on the ground, in the ice, and on balloo
 {% include section.html %}
 
 {% capture text %}
-Research faculty, postdocs, and graduate students working on RNO-G, HERON, PUEO,
-IceCube-Gen2, and PBR.
+We're a group of research faculty, postdocs, and graduate students who build
+instruments, spend summers on the ice, and dig through the data looking for the
+rarest particles in the universe.
 
 {%
   include button.html
@@ -77,8 +81,8 @@ IceCube-Gen2, and PBR.
 %}
 
 {% capture text %}
-Our papers, updated automatically from INSPIRE-HEP, with the ones led by our group
-highlighted.
+Curious about the details? Here are our papers, with the ones our group led at the
+top.
 
 {%
   include button.html
