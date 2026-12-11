@@ -1,47 +1,96 @@
 # Former group members, listed on the Team page.
-# `next` is where they went (optional). `inspire` is their name as it appears
-# on INSPIRE-HEP ("Last, First"); papers they first-authored are tagged group-led.
+# type: postdoc, phd, or other. `years`, `next` (where they went) and `url`
+# (their website) are optional. `inspire` is their name as it appears on
+# INSPIRE-HEP ("Last, First"); papers they first-authored are tagged group-led.
+- name: Marco Muzio
+  type: postdoc
+  years: 2022–2025
+  next: John Bahcall Fellow, WIPAC, University of Wisconsin–Madison
+  url: https://wipac.wisc.edu/member/muzio-marco
+  inspire: Muzio, Marco Stein
+- name: Valentin Decoene
+  type: postdoc
+  years: 2021–2023
+  next: Faculty, SUBATECH, Nantes
+  url: https://inspirehep.net/authors?q=Valentin%20Decoene
+  inspire: Decoene, Valentin
+- name: Kaeli Hughes
+  type: postdoc
+  years: '2022'
+  next: Assistant Professor, The Ohio State University
+  url: https://physics.osu.edu/people/hughes.525
+  inspire: Hughes, Kaeli
 - name: Bryan Hendricks
-  role: Ph.D. 2026
+  type: phd
+  years: Ph.D. 2026
+  url: https://igc.psu.edu/people/bio/blh5615/
   inspire: Hendricks, Bryan
 - name: Andrew Zeolla
-  role: Ph.D. 2025
+  type: phd
+  years: Ph.D. 2025
+  url: https://igc.psu.edu/people/bio/avz5228/
   inspire: Zeolla, Andrew
 - name: Zoe Riesen
+  type: other
 - name: Max Stapel-Kalat
+  type: other
 - name: Joe Crowley
+  type: other
 - name: Abdulrahman Kauther
+  type: other
 - name: Andres Rodriguez
+  type: other
 - name: Katie Carter
+  type: other
 - name: Sam Keechler
+  type: other
 - name: Jissell Jose
+  type: other
 - name: Miclaine Entman
+  type: other
 - name: Mercedes Vasquez
+  type: other
 - name: Brandon Dela Cruz
+  type: other
 - name: Sam Hopfe
   next: Private industry, technology
+  type: other
 - name: Jenny Smit
   next: Master's program, Oregon State University
+  type: other
 - name: Jaxon Stuhr
   next: UC Berkeley
+  type: other
 - name: Jacob Trevithick
   next: Cal Poly M.S. in Electrical Engineering; private industry
+  type: other
 - name: Corey Harris
   next: Master's program, University of Oregon
+  type: other
 - name: Luke Letwin
   next: Private industry, electrical engineering
+  type: other
 - name: Caroline Paciaroni
   next: Private industry, science and engineering
+  type: other
 - name: Sam Romano
+  type: other
 - name: Keith Lamy
   next: Private industry, engineering
+  type: other
 - name: Donald Hersam
   next: Private industry
+  type: other
 - name: Rebecca Shen
+  type: other
 - name: Alex Crawford
+  type: other
 - name: Matthew Hamlin
   next: Master's program, University of Washington
+  type: other
 - name: Wesley Messino
   next: Private industry, electrical engineering
+  type: other
 - name: Cora Karamitos
   next: Physics teacher, Paso Robles, CA
+  type: other
