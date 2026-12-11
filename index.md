@@ -1,22 +1,34 @@
 ---
 ---
 
-## Listening for the universe's most energetic particles
+## Exploring the extreme universe through particle astrophysics
 
-Somewhere out there, nature is accelerating particles to energies millions of times
-beyond anything we can reach on Earth, and we still don't know where or how.
-Neutrinos might tell us. Weakly interacting and uncharged, they propagate undeterred
-and unabsorbed through the universe, so they point straight back to where they came
-from. The catch: at the highest energies they are incredibly rare. To catch even a
-handful, you need a detector the size of a mountain range or an ice sheet.
+Cosmic neutrinos offer a unique window into the high-energy universe, informing both
+our understanding of astrophysics and fundamental physics at the highest energy
+scales. Our goal in the Wissel Lab is to discover the first neutrinos at ultra-high
+energies, greater than 100 PeV.
 
-So that's what we use. When a neutrino smashes into ice or rock, it makes a brief
-flash of radio waves, and radio travels a long way through ice and air. That lets us
-listen to huge natural volumes with antennas buried in the Greenland ice sheet,
-perched on mountaintops, and flown on balloons high above Antarctica.
+With the discovery of astrophysical neutrinos and gravitational waves, we have entered
+into a new era of multi-messenger astrophysics where combined observations from
+high-energy neutrinos, gamma rays, cosmic rays, and, soon, gravitational waves can map
+the complex dynamics of individual astrophysical objects. Flares, shocks, and other
+non-thermal processes can accelerate subatomic particles to the highest energies ever
+observed and neutrinos can be produced as the byproducts of hadronic acceleration.
+These messenger neutrinos carry with them information about the dynamics of their
+accelerator. We can also use these high-energy neutrinos to explore fundamental physics
+interactions at energies inaccessible to accelerators here on Earth.
 
-Want to know more? Take a look at our experiments below, read the latest news from
-the field, or [get in touch]({{ "contact" | relative_url }}) if you'd like to join us.
+We use radio detection techniques to search for cosmic neutrinos, because they are
+exceedingly rare events. Neutrinos and cosmic rays generate fast radio sparks when they
+initiate showers in ice or air. Because air and ice are both radio transparent, the
+particle showers can be detected from hundreds of kilometers away. Radio techniques
+allow us to build neutrino telescopes with enormous detector volumes to balance the low
+flux.
+
+Want to know more? Take a look at our experiments below, from the ice sheets of
+Greenland and Antarctica to the mountains of Argentina, where we're getting ready to
+build HERON. If you'd like to be part of it, we'd love to
+[hear from you]({{ "contact" | relative_url }}).
 
 {% include section.html %}
 
@@ -59,8 +71,8 @@ the field, or [get in touch]({{ "contact" | relative_url }}) if you'd like to jo
 
 {% capture text %}
 We're a group of research faculty, postdocs, and graduate students who build
-instruments, spend summers on the ice, and dig through the data looking for the
-rarest particles in the universe.
+instruments, spend summers on the ice (and soon in the mountains of Argentina), and
+dig through the data looking for the rarest particles in the universe.
 
 {%
   include button.html

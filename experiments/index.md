@@ -8,7 +8,7 @@ nav:
 # {% include icon.html icon="fa-solid fa-satellite-dish" %}Experiments
 
 Our experiments span the globe, from the top of the Greenland ice sheet to the
-mountains of Argentina to the skies over Antarctica. They all share one idea:
+skies over Antarctica, and soon to the mountains of Argentina. They all share one idea:
 listen for faint radio pulses from particle showers, using as much ice, rock, or
 air as we can watch at once. Here's what we're working on.
 
