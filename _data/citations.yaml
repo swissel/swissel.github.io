@@ -471,7 +471,8 @@
   publisher: Phys. Rev. D 107, 103030
   date: '2023-05-15'
   link: https://doi.org/10.1103/PhysRevD.107.103030
-  tags: []
+  tags:
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:2303.04170
