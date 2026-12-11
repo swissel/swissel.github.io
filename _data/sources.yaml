@@ -1,0 +1,216 @@
+# ---------------------------------------------------------------------------
+# MANUAL publication entries. Most papers come automatically from INSPIRE-HEP
+# (see _data/inspire.yaml). Use this file to:
+#
+#  * highlight a paper as group-led when the first author isn't a group member
+#    (e.g. alphabetical collaboration lists): repeat its `id` and give `tags`
+#    including "group-led" (list the experiment tag too, since tags are replaced)
+#  * hide a paper: give its `id` and `remove: true`
+#  * add a journal paper that isn't on the INSPIRE profile. Fill in title,
+#    authors, publisher and date; then no outside lookup is needed. Once the
+#    paper is claimed on INSPIRE, delete its entry here.
+# ---------------------------------------------------------------------------
+
+# --- group-led highlights -------------------------------------------------
+- id: doi:10.1088/1748-0221/21/09/P09029   # RNO-G beamformed trigger (R. Krebs)
+  tags: [RNO-G, group-led]
+
+# --- journal versions INSPIRE is missing ----------------------------------
+- id: doi:10.5194/tc-18-3433-2024
+  type: paper
+  title: "Brief communication: Precision measurement of the index of refraction of deep glacial ice at radio frequencies at Summit Station, Greenland"
+  authors: [C. Welling, et al., (RNO-G Collaboration)]
+  publisher: The Cryosphere 18, 3433
+  date: 2024-08-01
+  link: https://doi.org/10.5194/tc-18-3433-2024
+  tags: [RNO-G, group-led]
+  buttons:
+    - {type: preprint, text: "arXiv:2304.06181", link: "https://arxiv.org/abs/2304.06181"}
+
+- id: doi:10.1017/jog.2026.10133
+  type: paper
+  title: Probing the Firn Refractive Index Profile Using Antenna Response
+  authors: [RNO-G Collaboration]
+  publisher: J. Glaciol.
+  date: 2026-01-01
+  link: https://doi.org/10.1017/jog.2026.10133
+  tags: [RNO-G]
+  buttons:
+    - {type: preprint, text: "arXiv:2504.03862", link: "https://arxiv.org/abs/2504.03862"}
+
+# --- on ORCID but not on the INSPIRE profile ------------------------------
+
+- id: doi:10.1140/epjc/s10052-022-11049-7
+  type: paper
+  title: 'Snowmass white paper: beyond the standard model effects on neutrino flavor'
+  authors:
+  - C. A. Argüelles
+  - G. Barenboim
+  - M. Bustamante
+  - et al.
+  publisher: Eur. Phys. J. C 83, 15
+  date: '2023-01-01'
+  link: https://doi.org/10.1140/epjc/s10052-022-11049-7
+  buttons:
+  - type: preprint
+    text: arXiv:2203.10811
+    link: https://arxiv.org/abs/2203.10811
+- id: doi:10.1016/j.astropartphys.2022.102790
+  type: paper
+  title: Triboelectric backgrounds to radio-based polar ultra-high energy neutrino (UHEN) experiments
+  authors:
+  - J. A. Aguilar
+  - A. Anker
+  - P. Allison
+  - et al.
+  publisher: Astropart. Phys. 145, 102790
+  date: '2023-01-01'
+  link: https://doi.org/10.1016/j.astropartphys.2022.102790
+  buttons:
+  - type: preprint
+    text: arXiv:2103.06079
+    link: https://arxiv.org/abs/2103.06079
+- id: doi:10.1103/PhysRevD.105.063025
+  type: paper
+  title: 'SLAC T-510 experiment for radio emission from particle showers: Detailed simulation study and interpretation'
+  authors:
+  - K. Bechtol
+  - K. Belov
+  - K. Borch
+  - et al.
+  publisher: Phys. Rev. D 105, 063025
+  date: '2022-01-01'
+  link: https://doi.org/10.1103/PhysRevD.105.063025
+  buttons:
+  - type: preprint
+    text: arXiv:2111.04334
+    link: https://arxiv.org/abs/2111.04334
+- id: doi:10.1140/epjc/s10052-022-10034-4
+  type: paper
+  title: 'Reconstructing the neutrino energy for in-ice radio detectors: A study for the Radio Neutrino Observatory Greenland (RNO-G)'
+  authors:
+  - J. A. Aguilar
+  - P. Allison
+  - J. J. Beatty
+  - et al.
+  publisher: Eur. Phys. J. C 82, 147
+  date: '2022-01-01'
+  link: https://doi.org/10.1140/epjc/s10052-022-10034-4
+  tags:
+  - RNO-G
+  buttons:
+  - type: preprint
+    text: arXiv:2107.02604
+    link: https://arxiv.org/abs/2107.02604
+- id: doi:10.1088/1475-7516/2021/04/017
+  type: paper
+  title: A search for ultrahigh-energy neutrinos associated with astrophysical sources using the third flight of ANITA
+  authors:
+  - ANITA Collaboration
+  publisher: JCAP 04, 017
+  date: '2021-01-01'
+  link: https://doi.org/10.1088/1475-7516/2021/04/017
+  tags:
+  - ANITA
+  buttons:
+  - type: preprint
+    text: arXiv:2010.02869
+    link: https://arxiv.org/abs/2010.02869
+- id: doi:10.1103/PhysRevD.103.103007
+  type: paper
+  title: Modeling in-ice radio propagation with parabolic equation methods
+  authors:
+  - S. Prohira
+  - C. Sbrocco
+  - P. Allison
+  - et al.
+  publisher: Phys. Rev. D 103, 103007
+  date: '2021-01-01'
+  link: https://doi.org/10.1103/PhysRevD.103.103007
+  buttons:
+  - type: preprint
+    text: arXiv:2011.05997
+    link: https://arxiv.org/abs/2011.05997
+- id: doi:10.1103/PhysRevD.104.102006
+  type: paper
+  title: 'The Radar Echo Telescope for Cosmic Rays: Pathfinder experiment for a next-generation neutrino observatory'
+  authors:
+  - Radar Echo Telescope Collaboration
+  publisher: Phys. Rev. D 104, 102006
+  date: '2021-01-01'
+  link: https://doi.org/10.1103/PhysRevD.104.102006
+  buttons:
+  - type: preprint
+    text: arXiv:2104.00459
+    link: https://arxiv.org/abs/2104.00459
+- id: doi:10.1103/PhysRevLett.124.091101
+  type: paper
+  title: Observation of Radar Echoes From High-Energy Particle Cascades
+  authors:
+  - S. Prohira
+  - K. D. de Vries
+  - P. Allison
+  - et al.
+  publisher: Phys. Rev. Lett. 124, 091101
+  date: '2020-01-01'
+  link: https://doi.org/10.1103/PhysRevLett.124.091101
+  buttons:
+  - type: preprint
+    text: arXiv:1910.12830
+    link: https://arxiv.org/abs/1910.12830
+- id: doi:10.1103/PhysRevD.100.072003
+  type: paper
+  title: Suggestion of Coherent Radio Reflections from an Electron-Beam Induced Particle Cascade
+  authors:
+  - S. Prohira
+  - K. D. de Vries
+  - D. Besson
+  - et al.
+  publisher: Phys. Rev. D 100, 072003
+  date: '2019-01-01'
+  link: https://doi.org/10.1103/PhysRevD.100.072003
+  buttons:
+  - type: preprint
+    text: arXiv:1810.09914
+    link: https://arxiv.org/abs/1810.09914
+- id: doi:10.1119/1.4811435
+  type: paper
+  title: The use of DC glow discharges as undergraduate educational tools
+  authors:
+  - S. A. Wissel
+  - A. Zwicker
+  - J. Ross
+  - S. Gershman
+  publisher: Am. J. Phys. 81, 663
+  date: '2013-01-01'
+  link: https://doi.org/10.1119/1.4811435
+  tags:
+  - group-led
+- id: doi:10.1088/0004-637X/726/1/43
+  type: paper
+  title: Multi-wavelength Observations of the Flaring Gamma-ray Blazar 3C 66A in 2008 October
+  authors:
+  - VERITAS and Fermi-LAT Collaborations
+  publisher: Astrophys. J. 726, 43
+  date: '2011-01-01'
+  link: https://doi.org/10.1088/0004-637X/726/1/43
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:1011.1053
+    link: https://arxiv.org/abs/1011.1053
+- id: doi:10.1088/0004-637X/700/2/1034
+  type: paper
+  title: Multiwavelength Observations of LS I +61 303 with VERITAS, Swift and RXTE
+  authors:
+  - VERITAS Collaboration
+  publisher: Astrophys. J. 700, 1034
+  date: '2009-01-01'
+  link: https://doi.org/10.1088/0004-637X/700/2/1034
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:0904.4422
+    link: https://arxiv.org/abs/0904.4422

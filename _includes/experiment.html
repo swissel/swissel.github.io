@@ -1,0 +1,17 @@
+{% comment %} One experiment block, from _data/experiments.yaml {% endcomment %}
+{% assign x = include.experiment %}
+<div class="experiment" {% if x.image %}data-image{% endif %} id="{{ x.title | slugify }}">
+  {% if x.image %}
+    <a class="experiment-image" {% if x.link %}href="{{ x.link }}"{% endif %}>
+      <img src="{{ x.image | relative_url | uri_escape }}" alt="{{ x.image_alt | default: x.title }}" loading="lazy">
+    </a>
+  {% endif %}
+  <div class="experiment-text">
+    <p class="experiment-title">
+      {% if x.link %}<a href="{{ x.link }}">{{ x.title }}</a>{% else %}{{ x.title }}{% endif %}
+    </p>
+    <div class="experiment-subtitle">{{ x.subtitle }}</div>
+    {% if x.status %}<div class="experiment-status">{{ x.status }}</div>{% endif %}
+    {% unless include.compact %}{{ x.description | markdownify }}{% endunless %}
+  </div>
+</div>
