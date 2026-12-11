@@ -9,6 +9,10 @@ redirect_from:
 
 # {% include icon.html icon="fa-solid fa-users" %}Team
 
+We're physicists, engineers, and students who like building things and taking them
+to some of the coldest places on Earth, and now to the mountains of Argentina for
+HERON. Click on anyone to learn more about them.
+
 {% comment %}
 To show a group photo, upload it (e.g. assets/images/people/group.jpg) and
 uncomment the figure below.
@@ -40,8 +44,17 @@ uncomment the figure below.
 
 ## Former group members
 
+{% assign groups = "postdoc|Postdoctoral researchers,phd|Ph.D. graduates,other|Students and researchers" | split: "," %}
+{% for g in groups %}
+{% assign parts = g | split: "|" %}
+{% assign people = site.data.alumni | where: "type", parts[0] %}
+{% if people.size > 0 %}
+### {{ parts[1] }}
+
 <ul class="alumni">
-{% for a in site.data.alumni %}
-  <li>{{ a.name }}{% if a.role %} ({{ a.role }}){% endif %}{% if a.next %} — <span class="alumni-next">{{ a.next }}</span>{% endif %}</li>
+{% for a in people %}
+  <li>{% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% if a.years %} ({{ a.years }}){% endif %}{% if a.next %} — <span class="alumni-next">{{ a.next }}</span>{% endif %}</li>
 {% endfor %}
 </ul>
+{% endif %}
+{% endfor %}

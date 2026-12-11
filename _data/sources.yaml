@@ -15,6 +15,48 @@
 - id: doi:10.1088/1748-0221/21/09/P09029   # RNO-G beamformed trigger (R. Krebs)
   tags: [RNO-G, group-led]
 
+# papers marked * on the CV ("I and/or my group played a strong role")
+- id: doi:10.1088/1748-0221/20/04/P04015
+  tags: [RNO-G, group-led]
+- id: doi:10.1103/PhysRevD.110.063004
+  tags: [group-led]
+- id: doi:10.1103/PhysRevD.107.103030
+  tags: [group-led]
+- id: doi:10.1016/j.nima.2022.167889
+  tags: [BEACON, group-led]
+- id: doi:10.1016/j.jheap.2022.08.001
+  tags: [group-led]
+- id: doi:10.1103/PhysRevD.105.063025
+  tags: [T-510, group-led]
+- id: doi:10.1088/1361-6471/ac89d2
+  tags: [group-led]
+- id: doi:10.1103/PhysRevD.105.042001
+  tags: [ANITA, group-led]
+- id: doi:10.1088/1748-0221/16/08/P08035
+  tags: [PUEO, group-led]
+- id: doi:10.1088/1748-0221/16/03/P03025
+  tags: [RNO-G, group-led]
+- id: doi:10.1103/PhysRevLett.124.091101
+  tags: [group-led]
+- id: arxiv:1903.04333
+  tags: [group-led]
+- id: doi:10.1088/1748-0221/14/08/P08011
+  tags: [ANITA, group-led]
+- id: doi:10.1103/PhysRevD.99.063011
+  tags: [group-led]
+- id: doi:10.1103/PhysRevD.98.022009
+  tags: [VERITAS, group-led]
+- id: doi:10.1103/PhysRevD.98.043010
+  tags: [group-led]
+- id: doi:10.1103/PhysRevLett.121.161102
+  tags: [ANITA, group-led]
+- id: doi:10.1016/j.nima.2017.07.009
+  tags: [group-led]
+- id: doi:10.1103/PhysRevLett.116.141103
+  tags: [T-510, group-led]
+- id: doi:10.1088/1475-7516/2016/10/028
+  tags: [group-led]
+
 # --- journal versions INSPIRE is missing ----------------------------------
 - id: doi:10.5194/tc-18-3433-2024
   type: paper

@@ -7,6 +7,7 @@ aliases:
   - S. Wissel
   - S. A. Wissel
 links:
+  email: wissel@psu.edu
   orcid: 0000-0003-0569-6978
   google-scholar: RZAmpswAAAAJ
   github: swissel
@@ -14,19 +15,20 @@ redirect_from:
   - /about/
 ---
 
-Stephanie Wissel is an Associate Professor in the Departments of Physics and of
-Astronomy & Astrophysics at Penn State and a member of the
-[Institute for Gravitation and the Cosmos](https://www.igc.psu.edu/). Her group
-builds radio instruments to detect the highest-energy neutrinos in the universe,
-in the ice of Greenland, in the mountains of Argentina, and from balloons high
-above Antarctica.
+Stephanie Wissel is an Associate Professor of Physics and of Astronomy & Astrophysics
+at Penn State and a member of the
+[Institute for Gravitation and the Cosmos](https://www.igc.psu.edu/). She has spent
+her career chasing the most energetic particles in the universe, starting with
+gamma rays and cosmic rays and moving on to radio detection of neutrinos. Along the
+way she has worked in labs, at accelerators, on mountaintops, and on the ice in
+Greenland and Antarctica.
 
-She is the U.S. Continental Lead for the
-[Radio Neutrino Observatory Greenland (RNO-G)](https://radio.uchicago.edu/) and
-leads its cosmic-ray working group. She is a co-principal investigator of the
-ERC-funded [HERON](https://cordis.europa.eu/project/id/101224841) observatory, and
-works on [PUEO](https://heasarc.gsfc.nasa.gov/docs/heasarc/missions/pueo.html),
-the radio array of [IceCube-Gen2](https://icecube-gen2.wisc.edu/), and PBR.
+These days she is the U.S. Continental Lead for the
+[Radio Neutrino Observatory Greenland (RNO-G)](https://radio.uchicago.edu/), where she
+also leads the cosmic-ray working group. She is a co-PI of the new
+[HERON](https://cordis.europa.eu/project/id/101224841) observatory in Argentina, and
+works on [PUEO](https://heasarc.gsfc.nasa.gov/docs/heasarc/missions/pueo.html), the
+radio array of [IceCube-Gen2](https://icecube-gen2.wisc.edu/), and PBR.
 
 {% include button.html type="docs" text="Curriculum Vitae" link="assets/images/swissel_CV.pdf" %}
 
