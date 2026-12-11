@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="/preview/pr-8/feed.xml" rel="self" type="application/atom+xml" /><link href="/preview/pr-8/" rel="alternate" type="text/html" /><updated>2026-12-11T16:18:49+00:00</updated><id>/preview/pr-8/feed.xml</id><title type="html">Wissel Lab</title><subtitle>The Wissel Lab at Penn State builds radio instruments to detect the highest-energy neutrinos and cosmic rays in the universe.</subtitle><entry><title type="html">New paper: the design and flight of PUEO</title><link href="/preview/pr-8/2026/11/15/pueo-design-and-flight-paper.html" rel="alternate" type="text/html" title="New paper: the design and flight of PUEO" /><published>2026-11-15T00:00:00+00:00</published><updated>2026-12-11T16:17:56+00:00</updated><id>/preview/pr-8/2026/11/15/pueo-design-and-flight-paper</id><content type="html" xml:base="/preview/pr-8/2026/11/15/pueo-design-and-flight-paper.html"><![CDATA[<p>The PUEO collaboration has published a full description of the instrument and its
+2025–26 Antarctic flight in the <em>Journal of Instrumentation</em>.</p>
+
+<p><strong>Paper:</strong> PUEO Collaboration,
+<a href="https://doi.org/10.1088/1748-0221/21/11/P11027">JINST 21 (2026) P11027</a>
+· <a href="https://arxiv.org/abs/2610.35675">arXiv:2610.35675</a></p>]]></content><author><name>stephanie-wissel</name></author><category term="paper" /><category term="PUEO" /><summary type="html"><![CDATA[The PUEO collaboration has published a full description of the instrument and its 2025–26 Antarctic flight in the Journal of Instrumentation.]]></summary></entry><entry><title type="html">New paper: the beamformed trigger of RNO-G</title><link href="/preview/pr-8/2026/09/15/beamformed-trigger.html" rel="alternate" type="text/html" title="New paper: the beamformed trigger of RNO-G" /><published>2026-09-15T00:00:00+00:00</published><updated>2026-12-11T16:17:56+00:00</updated><id>/preview/pr-8/2026/09/15/beamformed-trigger</id><content type="html" xml:base="/preview/pr-8/2026/09/15/beamformed-trigger.html"><![CDATA[<p>A new RNO-G collaboration paper led by Ryan Krebs, published in the <em>Journal of
+Instrumentation</em>, describes RNO-G’s beamformed trigger and how it performs in the field.
+The trigger digitally combines the signals from a compact phased array of antennas deep
+in each station’s borehole, forming beams that pick out faint radio pulses from the
+background noise. This lowers the energy threshold of every station. The same technique
+is at the heart of PUEO, BEACON, and HERON.</p>
+
+<p><strong>Paper:</strong> RNO-G Collaboration,
+<a href="https://doi.org/10.1088/1748-0221/21/09/P09029">JINST 21 (2026) P09029</a>
+· <a href="https://arxiv.org/abs/2607.24470">arXiv:2607.24470</a></p>]]></content><author><name>stephanie-wissel</name></author><category term="paper" /><category term="RNO-G" /><summary type="html"><![CDATA[A new RNO-G collaboration paper led by Ryan Krebs, published in the Journal of Instrumentation, describes RNO-G’s beamformed trigger and how it performs in the field. The trigger digitally combines the signals from a compact phased array of antennas deep in each station’s borehole, forming beams that pick out faint radio pulses from the background noise. This lowers the energy threshold of every station. The same technique is at the heart of PUEO, BEACON, and HERON.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="/preview/pr-8/assets/images/gno_tent.jpg" /><media:content medium="image" url="/preview/pr-8/assets/images/gno_tent.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">RNO-G reaches twelve stations</title><link href="/preview/pr-8/2026/08/20/rno-g-twelve-stations.html" rel="alternate" type="text/html" title="RNO-G reaches twelve stations" /><published>2026-08-20T00:00:00+00:00</published><updated>2026-12-11T16:17:56+00:00</updated><id>/preview/pr-8/2026/08/20/rno-g-twelve-stations</id><content type="html" xml:base="/preview/pr-8/2026/08/20/rno-g-twelve-stations.html"><![CDATA[<p>The 2026 RNO-G field season at Summit Station wrapped up in August with four new stations
+installed, bringing the array to <strong>twelve working stations</strong>. Every station now runs
+RNO-G’s custom, fully digital data acquisition system. The drill team also prepared
+boreholes for three more stations, which will be instrumented in 2027 as the array
+grows toward its full 35 stations.</p>
+
+<p>Our group’s James Tutt was on the ice for the 2026 season. Read about it on his <a href="https://greenland2026.blogspot.com/">Greenland 2026 blog</a>.</p>]]></content><author><name>stephanie-wissel</name></author><category term="RNO-G" /><category term="fieldwork" /><summary type="html"><![CDATA[The 2026 RNO-G field season at Summit Station wrapped up in August with four new stations installed, bringing the array to twelve working stations. Every station now runs RNO-G’s custom, fully digital data acquisition system. The drill team also prepared boreholes for three more stations, which will be instrumented in 2027 as the array grows toward its full 35 stations.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="/preview/pr-8/assets/images/gno_tent.jpg" /><media:content medium="image" url="/preview/pr-8/assets/images/gno_tent.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Ryan Krebs graduates with his Ph.D.</title><link href="/preview/pr-8/2026/08/15/krebs-graduation.html" rel="alternate" type="text/html" title="Ryan Krebs graduates with his Ph.D." /><published>2026-08-15T00:00:00+00:00</published><updated>2026-12-11T16:17:56+00:00</updated><id>/preview/pr-8/2026/08/15/krebs-graduation</id><content type="html" xml:base="/preview/pr-8/2026/08/15/krebs-graduation.html"><![CDATA[<p>Congratulations to Ryan Krebs, who received his Ph.D. from Penn State at the August
+2026 commencement! Ryan’s work on RNO-G includes leading the paper on its beamformed
+trigger. He is staying on in the group as a postdoctoral researcher.</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="Dr. Ryan Krebs with Prof. Stephanie Wissel at Penn State s commencement.">
+    <img src="/preview/pr-8/assets/images/news/ryan-krebs-phd.jpg" style="
+        width: auto;
+        max-height: unset;
+      " alt="Dr. Ryan Krebs with Prof. Stephanie Wissel at Penn State s commencement." loading="lazy" onerror="this.src = '/preview/pr-8/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      Dr. Ryan Krebs with Prof. Stephanie Wissel at Penn State’s commencement.
+
+    </figcaption>
+  
+</figure>]]></content><author><name>stephanie-wissel</name></author><category term="people" /><category term="RNO-G" /><summary type="html"><![CDATA[Congratulations to Ryan Krebs, who received his Ph.D. from Penn State at the August 2026 commencement! Ryan’s work on RNO-G includes leading the paper on its beamformed trigger. He is staying on in the group as a postdoctoral researcher.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="/preview/pr-8/assets/images/news/ryan-krebs-phd.jpg" /><media:content medium="image" url="/preview/pr-8/assets/images/news/ryan-krebs-phd.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Congratulations, Dr. Bryan Hendricks!</title><link href="/preview/pr-8/2026/07/29/hendricks-defense.html" rel="alternate" type="text/html" title="Congratulations, Dr. Bryan Hendricks!" /><published>2026-07-29T00:00:00+00:00</published><updated>2026-12-11T16:17:56+00:00</updated><id>/preview/pr-8/2026/07/29/hendricks-defense</id><content type="html" xml:base="/preview/pr-8/2026/07/29/hendricks-defense.html"><![CDATA[<p>Bryan Hendricks successfully defended his Ph.D. dissertation, <em>Detector Development and
+In-Ice Askaryan Cosmic Ray Detection with RNO-G</em>, on July 29, 2026. Bryan developed the
+horizontally polarized antennas for the Radio Neutrino Observatory in Greenland (RNO-G)
+and worked on detecting cosmic rays in the ice. He will graduate from Penn State on
+December 18, 2026. Congratulations, Bryan!</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="Dr. Bryan Hendricks with his advisor, Prof. Stephanie Wissel, after his defense.">
+    <img src="/preview/pr-8/assets/images/news/bryan-hendricks-defense.jpg" style="
+        width: auto;
+        max-height: unset;
+      " alt="Dr. Bryan Hendricks with his advisor, Prof. Stephanie Wissel, after his defense." loading="lazy" onerror="this.src = '/preview/pr-8/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      Dr. Bryan Hendricks with his advisor, Prof. Stephanie Wissel, after his defense.
+
+    </figcaption>
+  
+</figure>]]></content><author><name>stephanie-wissel</name></author><category term="people" /><category term="RNO-G" /><summary type="html"><![CDATA[Bryan Hendricks successfully defended his Ph.D. dissertation, Detector Development and In-Ice Askaryan Cosmic Ray Detection with RNO-G, on July 29, 2026. Bryan developed the horizontally polarized antennas for the Radio Neutrino Observatory in Greenland (RNO-G) and worked on detecting cosmic rays in the ice. He will graduate from Penn State on December 18, 2026. Congratulations, Bryan!]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="/preview/pr-8/assets/images/news/bryan-hendricks-defense.jpg" /><media:content medium="image" url="/preview/pr-8/assets/images/news/bryan-hendricks-defense.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">PUEO completes its first flight over Antarctica</title><link href="/preview/pr-8/2026/01/13/pueo-flight.html" rel="alternate" type="text/html" title="PUEO completes its first flight over Antarctica" /><published>2026-01-13T00:00:00+00:00</published><updated>2026-12-11T16:17:56+00:00</updated><id>/preview/pr-8/2026/01/13/pueo-flight</id><content type="html" xml:base="/preview/pr-8/2026/01/13/pueo-flight.html"><![CDATA[<p>The Payload for Ultrahigh Energy Observations (PUEO) launched on December 20, 2025 from
+NASA’s Long Duration Balloon Facility near McMurdo Station, Antarctica. It was the first
+of NASA’s Astrophysics Pioneers missions to launch. Flying at about 120,000 feet, PUEO
+used the Antarctic ice sheet as its neutrino target. Over 23 days it circled the
+continent and recorded more than 50 TB of data, before the flight ended on January 12,</p>
+<ol>
+  <li>The payload and its data have been recovered from the ice.</li>
+</ol>
+
+<p>PUEO is the successor to ANITA. Its beamformed trigger and larger antenna array make it
+far more sensitive to neutrinos above 1 EeV. Our group led the Antarctic ground
+calibration effort, and is now working on the flight data.</p>
+
+<p>Read more: <a href="https://science.nasa.gov/science-research/science-enabling-technology/new-instrument-used-antarctic-ice-sheet-to-probe-extreme-universe/">NASA</a>
+· <a href="https://news.uchicago.edu/story/antarctica-balloon-lands-after-23-day-search-particles-outer-space">UChicago News</a></p>]]></content><author><name>stephanie-wissel</name></author><category term="PUEO" /><category term="fieldwork" /><summary type="html"><![CDATA[The Payload for Ultrahigh Energy Observations (PUEO) launched on December 20, 2025 from NASA’s Long Duration Balloon Facility near McMurdo Station, Antarctica. It was the first of NASA’s Astrophysics Pioneers missions to launch. Flying at about 120,000 feet, PUEO used the Antarctic ice sheet as its neutrino target. Over 23 days it circled the continent and recorded more than 50 TB of data, before the flight ended on January 12, The payload and its data have been recovered from the ice.]]></summary></entry><entry><title type="html">HERON awarded a €14M ERC Synergy Grant</title><link href="/preview/pr-8/2025/11/06/heron-erc-synergy.html" rel="alternate" type="text/html" title="HERON awarded a €14M ERC Synergy Grant" /><published>2025-11-06T00:00:00+00:00</published><updated>2026-12-11T16:17:56+00:00</updated><id>/preview/pr-8/2025/11/06/heron-erc-synergy</id><content type="html" xml:base="/preview/pr-8/2025/11/06/heron-erc-synergy.html"><![CDATA[<p>The European Research Council has awarded a Synergy Grant of €14 million (about
+$16.3 million) to build the <strong>Hybrid Elevated Radio Observatory for Neutrinos (HERON)</strong>.
+Synergy Grants fund small teams of principal investigators working together on
+ambitious problems. Stephanie Wissel is a co-PI alongside Kumiko Kotera (Institut
+d’Astrophysique de Paris, CNRS, coordinator), Olivier Martineau (Sorbonne Université),
+and Jaime Álvarez-Muñiz (Universidade de Santiago de Compostela), with partners in
+Argentina.</p>
+
+<p>HERON will be built on a mountain range in San Juan province, Argentina. It combines
+compact phased-array stations, following our BEACON prototype, with a sparse array of
+standalone antennas in the style of GRAND. The phased stations bring the sensitivity, and
+the standalone antennas pin down where each neutrino came from. Our group at Penn State
+will design and build the phased-array stations.</p>
+
+<p>Read more: <a href="https://www.psu.edu/news/eberly-college-science/story/international-team-awarded-163m-fund-neutrino-detection">Penn State news</a>
+· <a href="https://cordis.europa.eu/project/id/101224841">CORDIS project page</a></p>]]></content><author><name>stephanie-wissel</name></author><category term="HERON" /><category term="funding" /><summary type="html"><![CDATA[The European Research Council has awarded a Synergy Grant of €14 million (about $16.3 million) to build the Hybrid Elevated Radio Observatory for Neutrinos (HERON). Synergy Grants fund small teams of principal investigators working together on ambitious problems. Stephanie Wissel is a co-PI alongside Kumiko Kotera (Institut d’Astrophysique de Paris, CNRS, coordinator), Olivier Martineau (Sorbonne Université), and Jaime Álvarez-Muñiz (Universidade de Santiago de Compostela), with partners in Argentina.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="/preview/pr-8/assets/images/beacon_2019.jpg" /><media:content medium="image" url="/preview/pr-8/assets/images/beacon_2019.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">New paper: the sensitivity of BEACON to ultra-high-energy neutrinos</title><link href="/preview/pr-8/2025/09/15/beacon-sensitivity.html" rel="alternate" type="text/html" title="New paper: the sensitivity of BEACON to ultra-high-energy neutrinos" /><published>2025-09-15T00:00:00+00:00</published><updated>2026-12-11T16:17:56+00:00</updated><id>/preview/pr-8/2025/09/15/beacon-sensitivity</id><content type="html" xml:base="/preview/pr-8/2025/09/15/beacon-sensitivity.html"><![CDATA[<p>A new paper led by Andrew Zeolla, published in the <em>Journal of Cosmology and
+Astroparticle Physics</em>, calculates how sensitive a full-scale BEACON array would be,
+both to the diffuse flux of ultra-high-energy neutrinos and to transient sources. These
+studies helped shape the design of HERON.</p>
+
+<p><strong>Paper:</strong> A. Zeolla <em>et al.</em>, <a href="https://doi.org/10.1088/1475-7516/2025/09/033">JCAP 09 (2025) 033</a>
+· <a href="https://arxiv.org/abs/2504.13271">arXiv:2504.13271</a></p>]]></content><author><name>stephanie-wissel</name></author><category term="paper" /><category term="BEACON" /><summary type="html"><![CDATA[A new paper led by Andrew Zeolla, published in the Journal of Cosmology and Astroparticle Physics, calculates how sensitive a full-scale BEACON array would be, both to the diffuse flux of ultra-high-energy neutrinos and to transient sources. These studies helped shape the design of HERON.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="/preview/pr-8/assets/images/beacon_2019-2.jpg" /><media:content medium="image" url="/preview/pr-8/assets/images/beacon_2019-2.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">RNO-G 2025 season: drilling for the next stations</title><link href="/preview/pr-8/2025/08/31/rno-g-2025-season.html" rel="alternate" type="text/html" title="RNO-G 2025 season: drilling for the next stations" /><published>2025-08-31T00:00:00+00:00</published><updated>2026-12-11T16:17:56+00:00</updated><id>/preview/pr-8/2025/08/31/rno-g-2025-season</id><content type="html" xml:base="/preview/pr-8/2025/08/31/rno-g-2025-season.html"><![CDATA[<p>The 2025 RNO-G field season focused on drilling. The team drilled 100 m boreholes at four
+new station sites, ready to receive antennas the following summer, and maintained the
+eight operating stations.</p>]]></content><author><name>stephanie-wissel</name></author><category term="RNO-G" /><category term="fieldwork" /><summary type="html"><![CDATA[The 2025 RNO-G field season focused on drilling. The team drilled 100 m boreholes at four new station sites, ready to receive antennas the following summer, and maintained the eight operating stations.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="/preview/pr-8/assets/images/gno_tent.jpg" /><media:content medium="image" url="/preview/pr-8/assets/images/gno_tent.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">New paper: secondary lepton production, propagation, and interactions</title><link href="/preview/pr-8/2025/01/15/secondary-leptons.html" rel="alternate" type="text/html" title="New paper: secondary lepton production, propagation, and interactions" /><published>2025-01-15T00:00:00+00:00</published><updated>2026-12-11T16:17:56+00:00</updated><id>/preview/pr-8/2025/01/15/secondary-leptons</id><content type="html" xml:base="/preview/pr-8/2025/01/15/secondary-leptons.html"><![CDATA[<p>A new paper led by Austin Cummings, with Ryan Krebs and Stephanie Wissel, is now out in
+<em>Physical Review D</em>.</p>
+
+<p>When high-energy neutrinos pass through the Earth, their interactions produce secondary
+charged leptons, which can go on to make detectable signals. The paper studies how
+these secondaries are produced, propagate, and interact, and what that means for
+experiments looking for Earth-skimming and upgoing neutrinos.</p>
+
+<p><strong>Paper:</strong> A. Cummings, R. Krebs, S. Wissel <em>et al.</em>,
+<a href="https://doi.org/10.1103/PhysRevD.111.023012">Phys. Rev. D 111, 023012 (2025)</a>
+· <a href="https://arxiv.org/abs/2311.03646">arXiv:2311.03646</a></p>]]></content><author><name>stephanie-wissel</name></author><category term="paper" /><category term="theory" /><summary type="html"><![CDATA[A new paper led by Austin Cummings, with Ryan Krebs and Stephanie Wissel, is now out in Physical Review D.]]></summary></entry></feed>
