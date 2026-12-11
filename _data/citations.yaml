@@ -1,0 +1,1831 @@
+# DO NOT EDIT, GENERATED AUTOMATICALLY
+
+- id: arxiv:2611.30977
+  type: preprint
+  title: A data-driven absolute amplitude calibration for the Radio Neutrino Observatory
+    Greenland (RNO-G)
+  authors:
+  - RNO-G Collaboration
+  publisher: arXiv preprint
+  date: '2026-11-23'
+  link: https://arxiv.org/abs/2611.30977
+  tags:
+  - RNO-G
+  buttons:
+  - type: preprint
+    text: arXiv:2611.30977
+    link: https://arxiv.org/abs/2611.30977
+  plugin: inspire.py
+  file: inspire.yaml
+- id: arxiv:2611.14350
+  type: preprint
+  title: New Constraints on the Ultrahigh Energy Neutrino Flux from the First Array-Wide
+    Search with the Askaryan Radio Array
+  authors:
+  - ARA Collaboration
+  publisher: arXiv preprint
+  date: '2026-11-10'
+  link: https://arxiv.org/abs/2611.14350
+  tags:
+  - ARA
+  buttons:
+  - type: preprint
+    text: arXiv:2611.14350
+    link: https://arxiv.org/abs/2611.14350
+  plugin: inspire.py
+  file: inspire.yaml
+- id: arxiv:2611.14354
+  type: preprint
+  title: Analysis Methodology of the Search for Ultrahigh Energy Neutrinos in 10.6
+    Years of Askaryan Radio Array Data
+  authors:
+  - ARA Collaboration
+  publisher: arXiv preprint
+  date: '2026-11-10'
+  link: https://arxiv.org/abs/2611.14354
+  tags:
+  - ARA
+  buttons:
+  - type: preprint
+    text: arXiv:2611.14354
+    link: https://arxiv.org/abs/2611.14354
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1748-0221/21/11/P11027
+  type: paper
+  title: The design and flight of the Payload for Ultrahigh Energy Observations (PUEO)
+  authors:
+  - PUEO Collaboration
+  publisher: JINST 21, P11027
+  date: '2026-11-23'
+  link: https://doi.org/10.1088/1748-0221/21/11/P11027
+  tags:
+  - PUEO
+  buttons:
+  - type: preprint
+    text: arXiv:2610.35675
+    link: https://arxiv.org/abs/2610.35675
+  plugin: inspire.py
+  file: inspire.yaml
+- id: arxiv:2610.29942
+  type: preprint
+  title: PBR sensitivity to boosted dark matter explanation for the KM3-230213A event
+  authors:
+  - M. H. Reno
+  - T. Venters
+  - M. Abrate
+  - et al.
+  publisher: arXiv preprint
+  date: '2026-10-21'
+  link: https://arxiv.org/abs/2610.29942
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:2610.29942
+    link: https://arxiv.org/abs/2610.29942
+  plugin: inspire.py
+  file: inspire.yaml
+- id: arxiv:2610.29923
+  type: preprint
+  title: Cosmic Ray Observations using Coincident Scintillator and Radio Signals with
+    the Beamforming Elevated Array for COsmic Neutrinos (BEACON)
+  authors:
+  - BEACON Collaboration
+  publisher: arXiv preprint
+  date: '2026-10-21'
+  link: https://arxiv.org/abs/2610.29923
+  tags:
+  - BEACON
+  buttons:
+  - type: preprint
+    text: arXiv:2610.29923
+    link: https://arxiv.org/abs/2610.29923
+  plugin: inspire.py
+  file: inspire.yaml
+- id: arxiv:2608.27787
+  type: preprint
+  title: Low-energy antinuclei measurements for background-free indirect dark matter
+    searches and PBH signatures
+  authors:
+  - T. Aramaki
+  - I. Cholis
+  - P. von Doetinchem
+  - et al.
+  publisher: arXiv preprint
+  date: '2026-08-27'
+  link: https://arxiv.org/abs/2608.27787
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:2608.27787
+    link: https://arxiv.org/abs/2608.27787
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1748-0221/21/09/P09029
+  type: paper
+  title: 'The beamformed trigger of RNO-G: its design and in-field performance'
+  authors:
+  - RNO-G Collaboration
+  publisher: JINST 21, P09029
+  date: '2026-09-01'
+  link: https://doi.org/10.1088/1748-0221/21/09/P09029
+  tags:
+  - RNO-G
+  - group-led
+  buttons:
+  - type: preprint
+    text: arXiv:2607.24470
+    link: https://arxiv.org/abs/2607.24470
+  plugin: sources.py
+  file: sources.yaml
+- id: arxiv:2607.24955
+  type: preprint
+  title: Simulation of combined radio and radar signals at the Radar Echo Telescope
+    for Cosmic Rays
+  authors:
+  - K. Nivedita
+  - I. Loudon
+  - J. Loonen
+  - et al.
+  publisher: arXiv preprint
+  date: '2026-07-27'
+  link: https://arxiv.org/abs/2607.24955
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:2607.24955
+    link: https://arxiv.org/abs/2607.24955
+  plugin: inspire.py
+  file: inspire.yaml
+- id: arxiv:2607.05285
+  type: preprint
+  title: Trigger system for the Payload for Ultrahigh Energy Observations (PUEO) balloon-borne
+    neutrino detector
+  authors:
+  - Q. Abarr
+  - J. Alfaro
+  - P. Allison
+  - et al.
+  publisher: arXiv preprint
+  date: '2026-07-06'
+  link: https://arxiv.org/abs/2607.05285
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:2607.05285
+    link: https://arxiv.org/abs/2607.05285
+  plugin: inspire.py
+  file: inspire.yaml
+- id: arxiv:2605.04268
+  type: preprint
+  title: Sensitivity of the As-Built Askaryan Radio Array to Ultra-High Energy Neutrinos
+  authors:
+  - ARA Collaboration
+  publisher: arXiv preprint
+  date: '2026-05-05'
+  link: https://arxiv.org/abs/2605.04268
+  tags:
+  - ARA
+  buttons:
+  - type: preprint
+    text: arXiv:2605.04268
+    link: https://arxiv.org/abs/2605.04268
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1475-7516/2026/07/001
+  type: paper
+  title: 'POEMMA-Balloon with Radio: A multi-messenger, multi-detector balloon payload'
+  authors:
+  - PBR Collaboration
+  publisher: JCAP 07, 001
+  date: '2026-07-01'
+  link: https://doi.org/10.1088/1475-7516/2026/07/001
+  tags:
+  - PBR
+  buttons:
+  - type: preprint
+    text: arXiv:2601.19997
+    link: https://arxiv.org/abs/2601.19997
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/xwqy-yzrk
+  type: paper
+  title: Observation of In-Ice Askaryan Radiation from High-Energy Cosmic Rays
+  authors:
+  - ARA Collaboration
+  publisher: Phys. Rev. Lett. 136, 151003
+  date: '2026-04-17'
+  link: https://doi.org/10.1103/xwqy-yzrk
+  tags:
+  - ARA
+  buttons:
+  - type: preprint
+    text: arXiv:2510.21104
+    link: https://arxiv.org/abs/2510.21104
+  plugin: inspire.py
+  file: inspire.yaml
+- id: arxiv:2508.05973
+  type: preprint
+  title: First Ultra High Energy Neutrino Search with a Hybrid Phased and Traditional
+    Detector in the Askaryan Radio Array
+  authors:
+  - ARA Collaboration
+  publisher: arXiv preprint
+  date: '2025-08-08'
+  link: https://arxiv.org/abs/2508.05973
+  tags:
+  - ARA
+  buttons:
+  - type: preprint
+    text: arXiv:2508.05973
+    link: https://arxiv.org/abs/2508.05973
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1093/mnras/staf1035
+  type: paper
+  title: "A radio-quiet AGN as a candidate counterpart to neutrino event IceCube\u2013\
+    200615A"
+  authors:
+  - F. McBride
+  - N. Schettino
+  - "J. D. O\u2019Brien"
+  - et al.
+  publisher: Mon. Not. Roy. Astron. Soc. 541, 1613
+  date: '2025-06-26'
+  link: https://doi.org/10.1093/mnras/staf1035
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:2506.20064
+    link: https://arxiv.org/abs/2506.20064
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1748-0221/20/11/P11015
+  type: paper
+  title: Radio emission from airplanes as observed with RNO-G
+  authors:
+  - RNO-G Collaboration
+  publisher: JINST 20, P11015
+  date: '2025-11-20'
+  link: https://doi.org/10.1088/1748-0221/20/11/P11015
+  tags:
+  - RNO-G
+  buttons:
+  - type: preprint
+    text: arXiv:2506.17522
+    link: https://arxiv.org/abs/2506.17522
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1475-7516/2025/09/033
+  type: paper
+  title: Sensitivity of BEACON to ultra-high energy diffuse and transient neutrinos
+  authors:
+  - BEACON Collaboration
+  publisher: JCAP 09, 033
+  date: '2025-09-11'
+  link: https://doi.org/10.1088/1475-7516/2025/09/033
+  tags:
+  - BEACON
+  - group-led
+  buttons:
+  - type: preprint
+    text: arXiv:2504.13271
+    link: https://arxiv.org/abs/2504.13271
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1475-7516/2026/01/027
+  type: paper
+  title: 'Observational strategies for ultrahigh-energy neutrinos: the importance
+    of deep sensitivity for detection and astronomy'
+  authors:
+  - K. Kotera
+  - M. Mukhopadhyay
+  - R. Alves Batista
+  - D. Fox
+  - O. Martineau-Huynh
+  - K. Murase
+  - S. Wissel
+  - A. Zeolla
+  publisher: JCAP 01, 027
+  date: '2026-01-21'
+  link: https://doi.org/10.1088/1475-7516/2026/01/027
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:2504.08973
+    link: https://arxiv.org/abs/2504.08973
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevLett.134.121003
+  type: paper
+  title: Search for the Anomalous Events Detected by ANITA Using the Pierre Auger
+    Observatory
+  authors:
+  - Pierre Auger Collaboration
+  publisher: Phys. Rev. Lett. 134, 121003
+  date: '2025-03-27'
+  link: https://doi.org/10.1103/PhysRevLett.134.121003
+  tags:
+  - Pierre Auger
+  buttons:
+  - type: preprint
+    text: arXiv:2502.04513
+    link: https://arxiv.org/abs/2502.04513
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1748-0221/20/04/P04015
+  type: paper
+  title: Instrument design and performance of the first seven stations of RNO-G
+  authors:
+  - RNO-G Collaboration
+  publisher: JINST 20, P04015
+  date: '2025-04-11'
+  link: https://doi.org/10.1088/1748-0221/20/04/P04015
+  tags:
+  - RNO-G
+  buttons:
+  - type: preprint
+    text: arXiv:2411.12922
+    link: https://arxiv.org/abs/2411.12922
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1140/epjs/s11734-025-01708-7
+  type: paper
+  title: 'Askaryan Radio Array: searching for the highest energy neutrinos'
+  authors:
+  - ARA Collaboration
+  publisher: Eur. Phys. J. ST 234, 5065
+  date: '2025-07-17'
+  link: https://doi.org/10.1140/epjs/s11734-025-01708-7
+  tags:
+  - ARA
+  buttons:
+  - type: preprint
+    text: arXiv:2411.01761
+    link: https://arxiv.org/abs/2411.01761
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/c2x7-6gq7
+  type: paper
+  title: 'Initial performance of the Radar Echo Telescope for Cosmic Rays: Pathfinder
+    for a next-generation neutrino detector'
+  authors:
+  - Radar Echo Telescope Collaboration
+  publisher: Phys. Rev. D 114, 082006
+  date: '2026-10-15'
+  link: https://doi.org/10.1103/c2x7-6gq7
+  tags:
+  - Radar Echo Telescope
+  buttons:
+  - type: preprint
+    text: arXiv:2409.07511
+    link: https://arxiv.org/abs/2409.07511
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevD.110.063004
+  type: paper
+  title: 'Ultrahigh-energy neutrino searches using next-generation gravitational wave
+    detectors at radio neutrino detectors: GRAND, IceCube-Gen2 Radio, and RNO-G'
+  authors:
+  - M. Mukhopadhyay
+  - K. Kotera
+  - S. Wissel
+  - K. Murase
+  - S. S. Kimura
+  publisher: Phys. Rev. D 110, 063004
+  date: '2024-09-03'
+  link: https://doi.org/10.1103/PhysRevD.110.063004
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:2406.19440
+    link: https://arxiv.org/abs/2406.19440
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1016/j.astropartphys.2024.103024
+  type: paper
+  title: Solar flare observations with the Radio Neutrino Observatory Greenland (RNO-G)
+  authors:
+  - S. Agarwal
+  - J. A. Aguilar
+  - S. Ali
+  - et al.
+  publisher: Astropart. Phys. 164, 103024
+  date: '2024-08-03'
+  link: https://doi.org/10.1016/j.astropartphys.2024.103024
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:2404.14995
+    link: https://arxiv.org/abs/2404.14995
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevD.111.023012
+  type: paper
+  title: Secondary lepton production, propagation, and interactions
+  authors:
+  - A. Cummings
+  - R. Krebs
+  - S. Wissel
+  - "J. Alvarez-Mu\xF1iz"
+  - W. R. Carvalho Jr.
+  - A. Romero-Wolf
+  - H. Schoorlemmer
+  - E. Zas
+  publisher: Phys. Rev. D 111, 023012
+  date: '2025-01-08'
+  link: https://doi.org/10.1103/PhysRevD.111.023012
+  tags:
+  - group-led
+  buttons:
+  - type: preprint
+    text: arXiv:2311.03646
+    link: https://arxiv.org/abs/2311.03646
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevD.109.083012
+  type: paper
+  title: Macroscopic approach to the radar echo scatter from high-energy particle
+    cascades
+  authors:
+  - Radar Echo Telescope Collaboration
+  publisher: Phys. Rev. D 109, 083012
+  date: '2024-04-08'
+  link: https://doi.org/10.1103/PhysRevD.109.083012
+  tags:
+  - Radar Echo Telescope
+  buttons:
+  - type: preprint
+    text: arXiv:2310.06731
+    link: https://arxiv.org/abs/2310.06731
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevD.107.103030
+  type: paper
+  title: Prospects for joint cosmic ray and neutrino constraints on the evolution
+    of trans-Greisen-Zatsepin-Kuzmin proton sources
+  authors:
+  - M. S. Muzio
+  - M. Unger
+  - S. Wissel
+  publisher: Phys. Rev. D 107, 103030
+  date: '2023-05-15'
+  link: https://doi.org/10.1103/PhysRevD.107.103030
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:2303.04170
+    link: https://arxiv.org/abs/2303.04170
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1475-7516/2023/01/041
+  type: paper
+  title: Neutrino propagation in the Earth and emerging charged leptons with nuPyProp
+  authors:
+  - D. Garg
+  - S. Patel
+  - M. H. Reno
+  - et al.
+  publisher: JCAP 01, 041
+  date: '2023-01-25'
+  link: https://doi.org/10.1088/1475-7516/2023/01/041
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:2209.15581
+    link: https://arxiv.org/abs/2209.15581
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.3847/1538-4357/acafdd
+  type: paper
+  title: Search for Gamma-Ray and Neutrino Coincidences Using HAWC and ANTARES Data
+  authors:
+  - AMON Team Collaboration
+  publisher: Astrophys. J. 944, 166
+  date: '2023-02-22'
+  link: https://doi.org/10.3847/1538-4357/acafdd
+  tags:
+  - AMON Team
+  buttons:
+  - type: preprint
+    text: arXiv:2209.13462
+    link: https://arxiv.org/abs/2209.13462
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1016/j.nima.2022.167889
+  type: paper
+  title: Design and initial performance of the prototype for the BEACON instrument
+    for detection of ultrahigh energy particles
+  authors:
+  - D. Southall
+  - C. Deaconu
+  - V. Decoene
+  - et al.
+  publisher: Nucl. Instrum. Meth. A 1048, 167889
+  date: '2022-12-09'
+  link: https://doi.org/10.1016/j.nima.2022.167889
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:2206.09660
+    link: https://arxiv.org/abs/2206.09660
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1016/j.jheap.2022.08.001
+  type: paper
+  title: 'High-energy and ultra-high-energy neutrinos: A Snowmass white paper'
+  authors:
+  - M. Ackermann
+  - M. Bustamante
+  - L. Lu
+  - et al.
+  publisher: JHEAp 36, 158
+  date: '2022-11-01'
+  link: https://doi.org/10.1016/j.jheap.2022.08.001
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:2203.08096
+    link: https://arxiv.org/abs/2203.08096
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1361-6471/ac89d2
+  type: paper
+  title: 'Tau neutrinos in the next decade: from GeV to EeV'
+  authors:
+  - R. Mammen Abraham
+  - "J. Alvarez-Mu\xF1iz"
+  - "C. A. Arg\xFCelles"
+  - et al.
+  publisher: J. Phys. G 49, 110501
+  date: '2022-10-11'
+  link: https://doi.org/10.1088/1361-6471/ac89d2
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:2203.05591
+    link: https://arxiv.org/abs/2203.05591
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevD.105.122006
+  type: paper
+  title: Low-threshold ultrahigh-energy neutrino search with the Askaryan Radio Array
+  authors:
+  - ARA Collaboration
+  publisher: Phys. Rev. D 105, 122006
+  date: '2022-06-15'
+  link: https://doi.org/10.1103/PhysRevD.105.122006
+  tags:
+  - ARA
+  buttons:
+  - type: preprint
+    text: arXiv:2202.07080
+    link: https://arxiv.org/abs/2202.07080
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1017/jog.2022.40
+  type: paper
+  title: In situ, broadband measurement of the radio frequency attenuation length
+    at Summit Station, Greenland
+  authors:
+  - J. A. Aguilar
+  - P. Allison
+  - J. J. Beatty
+  - et al.
+  publisher: J. Glaciol. 68, 1234
+  date: '2022-05-30'
+  link: https://doi.org/10.1017/jog.2022.40
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:2201.07846
+    link: https://arxiv.org/abs/2201.07846
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevD.105.042001
+  type: paper
+  title: Analysis of a tau neutrino origin for the near-horizon air shower events
+    observed by the fourth flight of the Antarctic Impulsive Transient Antenna
+  authors:
+  - ANITA Collaboration
+  publisher: Phys. Rev. D 105, 042001
+  date: '2022-02-07'
+  link: https://doi.org/10.1103/PhysRevD.105.042001
+  tags:
+  - ANITA
+  buttons:
+  - type: preprint
+    text: arXiv:2112.07069
+    link: https://arxiv.org/abs/2112.07069
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevD.108.102002
+  type: paper
+  title: Using evolutionary algorithms to design antennas with greater sensitivity
+    to ultrahigh energy neutrinos
+  authors:
+  - J. Rolla
+  - A. Machtay
+  - A. Patton
+  - et al.
+  - (GENETIS Collaboration)
+  publisher: Phys. Rev. D 108, 102002
+  date: '2023-11-03'
+  link: https://doi.org/10.1103/PhysRevD.108.102002
+  tags:
+  - GENETIS
+  buttons:
+  - type: preprint
+    text: arXiv:2112.03246
+    link: https://arxiv.org/abs/2112.03246
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1748-0221/16/03/P03025
+  type: paper
+  title: Design and Sensitivity of the Radio Neutrino Observatory in Greenland (RNO-G)
+  authors:
+  - RNO-G Collaboration
+  publisher: JINST 16, P03025
+  date: '2021-03-15'
+  link: https://doi.org/10.1088/1748-0221/16/03/P03025
+  tags:
+  - RNO-G
+  buttons:
+  - type: preprint
+    text: arXiv:2010.12279
+    link: https://arxiv.org/abs/2010.12279
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1748-0221/16/08/P08035
+  type: paper
+  title: 'The Payload for Ultrahigh Energy Observations (PUEO): a white paper'
+  authors:
+  - PUEO Collaboration
+  publisher: JINST 16, P08035
+  date: '2021-08-12'
+  link: https://doi.org/10.1088/1748-0221/16/08/P08035
+  tags:
+  - PUEO
+  buttons:
+  - type: preprint
+    text: arXiv:2010.02892
+    link: https://arxiv.org/abs/2010.02892
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1475-7516/2021/04/016
+  type: paper
+  title: Experimental tests of sub-surface reflectors as an explanation for the ANITA
+    anomalous events
+  authors:
+  - D. Smith
+  - D. Z. Besson
+  - C. Deaconu
+  - et al.
+  publisher: JCAP 04, 016
+  date: '2021-04-07'
+  link: https://doi.org/10.1088/1475-7516/2021/04/016
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:2009.13010
+    link: https://arxiv.org/abs/2009.13010
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevLett.126.071103
+  type: paper
+  title: Unusual Near-Horizon Cosmic-Ray-like Events Observed by ANITA-IV
+  authors:
+  - ANITA Collaboration
+  publisher: Phys. Rev. Lett. 126, 071103
+  date: '2021-02-20'
+  link: https://doi.org/10.1103/PhysRevLett.126.071103
+  tags:
+  - ANITA
+  buttons:
+  - type: preprint
+    text: arXiv:2008.05690
+    link: https://arxiv.org/abs/2008.05690
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1361-6471/abbd48
+  type: paper
+  title: 'IceCube-Gen2: the window to the extreme Universe'
+  authors:
+  - IceCube-Gen2 Collaboration
+  publisher: J. Phys. G 48, 060501
+  date: '2021-04-29'
+  link: https://doi.org/10.1088/1361-6471/abbd48
+  tags:
+  - IceCube-Gen2
+  buttons:
+  - type: preprint
+    text: arXiv:2008.04323
+    link: https://arxiv.org/abs/2008.04323
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1475-7516/2020/11/065
+  type: paper
+  title: Prospects for high-elevation radio detection of >100 PeV tau neutrinos
+  authors:
+  - S. Wissel
+  - A. Romero-Wolf
+  - H. Schoorlemmer
+  - et al.
+  publisher: JCAP 11, 065
+  date: '2020-11-30'
+  link: https://doi.org/10.1088/1475-7516/2020/11/065
+  tags:
+  - group-led
+  buttons:
+  - type: preprint
+    text: arXiv:2004.12718
+    link: https://arxiv.org/abs/2004.12718
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevD.102.043021
+  type: paper
+  title: Constraints on the diffuse flux of ultrahigh energy neutrinos from four years
+    of Askaryan Radio Array data in two stations
+  authors:
+  - ARA Collaboration
+  publisher: Phys. Rev. D 102, 043021
+  date: '2020-08-27'
+  link: https://doi.org/10.1103/PhysRevD.102.043021
+  tags:
+  - ARA
+  buttons:
+  - type: preprint
+    text: arXiv:1912.00987
+    link: https://arxiv.org/abs/1912.00987
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1475-7516/2020/12/009
+  type: paper
+  title: Long-baseline horizontal radio-frequency transmission through polar ice
+  authors:
+  - P. Allison
+  - S. Archambault
+  - J. J. Beatty
+  - et al.
+  publisher: JCAP 12, 009
+  date: '2020-12-03'
+  link: https://doi.org/10.1088/1475-7516/2020/12/009
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1908.10689
+    link: https://arxiv.org/abs/1908.10689
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1140/epjc/s10052-020-7612-8
+  type: paper
+  title: 'NuRadioMC: Simulating the radio emission of neutrinos from interaction to
+    detector'
+  authors:
+  - C. Glaser
+  - C. Pfendner
+  - "D. Garc\xEDa-Fern\xE1ndez"
+  - et al.
+  publisher: Eur. Phys. J. C 80, 77
+  date: '2020-01-31'
+  link: https://doi.org/10.1140/epjc/s10052-020-7612-8
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1906.01670
+    link: https://arxiv.org/abs/1906.01670
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1748-0221/14/08/P08011
+  type: paper
+  title: The simulation of the sensitivity of the Antarctic Impulsive Transient Antenna
+    (ANITA) to Askaryan radiation from cosmogenic neutrinos interacting in the Antarctic
+    Ice
+  authors:
+  - ANITA Collaboration
+  publisher: JINST 14, P08011
+  date: '2019-08-08'
+  link: https://doi.org/10.1088/1748-0221/14/08/P08011
+  tags:
+  - ANITA
+  buttons:
+  - type: preprint
+    text: arXiv:1903.11043
+    link: https://arxiv.org/abs/1903.11043
+  plugin: inspire.py
+  file: inspire.yaml
+- id: arxiv:1903.04333
+  type: paper
+  title: Fundamental Physics with High-Energy Cosmic Neutrinos
+  authors:
+  - M. Ackermann
+  - M. Ahlers
+  - L. Anchordoqui
+  - et al.
+  publisher: Bull. Am. Astron. Soc. 51, 215
+  date: '2019-01-01'
+  link: https://arxiv.org/abs/1903.04333
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1903.04333
+    link: https://arxiv.org/abs/1903.04333
+  plugin: inspire.py
+  file: inspire.yaml
+- id: arxiv:1903.04334
+  type: paper
+  title: Astrophysics Uniquely Enabled by Observations of High-Energy Cosmic Neutrinos
+  authors:
+  - M. Ackermann
+  - M. Ahlers
+  - L. Anchordoqui
+  - et al.
+  publisher: Bull. Am. Astron. Soc. 51, 185
+  date: '2019-01-01'
+  link: https://arxiv.org/abs/1903.04334
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1903.04334
+    link: https://arxiv.org/abs/1903.04334
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevD.99.122001
+  type: paper
+  title: Constraints on the ultrahigh-energy cosmic neutrino flux from the fourth
+    flight of ANITA
+  authors:
+  - ANITA Collaboration
+  publisher: Phys. Rev. D 99, 122001
+  date: '2019-06-11'
+  link: https://doi.org/10.1103/PhysRevD.99.122001
+  tags:
+  - ANITA
+  buttons:
+  - type: preprint
+    text: arXiv:1902.04005
+    link: https://arxiv.org/abs/1902.04005
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevD.99.063011
+  type: paper
+  title: Comprehensive analysis of anomalous ANITA events disfavors a diffuse tau-neutrino
+    flux origin
+  authors:
+  - A. Romero-Wolf
+  - S. A. Wissel
+  - H. Schoorlemmer
+  - et al.
+  publisher: Phys. Rev. D 99, 063011
+  date: '2019-03-19'
+  link: https://doi.org/10.1103/PhysRevD.99.063011
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1811.07261
+    link: https://arxiv.org/abs/1811.07261
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1016/j.nima.2019.01.067
+  type: paper
+  title: Design and performance of an interferometric trigger array for radio detection
+    of high-energy neutrinos
+  authors:
+  - P. Allison
+  - S. Archambault
+  - R. Bard
+  - et al.
+  publisher: Nucl. Instrum. Meth. A 930, 112
+  date: '2019-06-21'
+  link: https://doi.org/10.1016/j.nima.2019.01.067
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1809.04573
+    link: https://arxiv.org/abs/1809.04573
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevD.98.022009
+  type: paper
+  title: Measurement of the Iron Spectrum in Cosmic Rays by VERITAS
+  authors:
+  - VERITAS Collaboration
+  publisher: Phys. Rev. D 98, 022009
+  date: '2018-07-26'
+  link: https://doi.org/10.1103/PhysRevD.98.022009
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:1807.08010
+    link: https://arxiv.org/abs/1807.08010
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevD.98.043010
+  type: paper
+  title: Measurements and Modeling of Near-Surface Radio Propagation in Glacial Ice
+    and Implications for Neutrino Experiments
+  authors:
+  - C. Deaconu
+  - A. G. Vieregg
+  - S. A. Wissel
+  - et al.
+  publisher: Phys. Rev. D 98, 043010
+  date: '2018-08-13'
+  link: https://doi.org/10.1103/PhysRevD.98.043010
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1805.12576
+    link: https://arxiv.org/abs/1805.12576
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevLett.121.161102
+  type: paper
+  title: Observation of an Unusual Upward-going Cosmic-ray-like Event in the Third
+    Flight of ANITA
+  authors:
+  - ANITA Collaboration
+  publisher: Phys. Rev. Lett. 121, 161102
+  date: '2018-10-18'
+  link: https://doi.org/10.1103/PhysRevLett.121.161102
+  tags:
+  - ANITA
+  buttons:
+  - type: preprint
+    text: arXiv:1803.05088
+    link: https://arxiv.org/abs/1803.05088
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevD.98.022001
+  type: paper
+  title: Constraints on the diffuse high-energy neutrino flux from the third flight
+    of ANITA
+  authors:
+  - ANITA Collaboration
+  publisher: Phys. Rev. D 98, 022001
+  date: '2018-07-03'
+  link: https://doi.org/10.1103/PhysRevD.98.022001
+  tags:
+  - ANITA
+  buttons:
+  - type: preprint
+    text: arXiv:1803.02719
+    link: https://arxiv.org/abs/1803.02719
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevD.98.042004
+  type: paper
+  title: Antarctic surface reflectivity calculations and measurements from the ANITA-4
+    and HiCal-2 experiments
+  authors:
+  - S. Prohira
+  - A. Novikov
+  - P. Dasgupta
+  - et al.
+  publisher: Phys. Rev. D 98, 042004
+  date: '2018-08-27'
+  link: https://doi.org/10.1103/PhysRevD.98.042004
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1801.08909
+    link: https://arxiv.org/abs/1801.08909
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1016/j.astropartphys.2019.01.004
+  type: paper
+  title: Measurement of the real dielectric permittivity $\epsilon_r$ of glacial ice
+  authors:
+  - P. Allison
+  - D. Z. Besson
+  - S. Archambault
+  - et al.
+  publisher: Astropart. Phys. 108, 63
+  date: '2019-03-01'
+  link: https://doi.org/10.1016/j.astropartphys.2019.01.004
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1712.03301
+    link: https://arxiv.org/abs/1712.03301
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1016/j.nima.2018.11.092
+  type: paper
+  title: 'HiCal 2: An instrument designed for calibration of the ANITA experiment
+    and for Antarctic surface reflectivity measurements'
+  authors:
+  - S. Prohira
+  - A. Novikov
+  - D. Z. Besson
+  - et al.
+  publisher: Nucl. Instrum. Meth. A 918, 60
+  date: '2019-02-21'
+  link: https://doi.org/10.1016/j.nima.2018.11.092
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1710.11175
+    link: https://arxiv.org/abs/1710.11175
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1016/j.nima.2018.03.059
+  type: paper
+  title: Dynamic tunable notch filters for the Antarctic Impulsive Transient Antenna
+    (ANITA)
+  authors:
+  - P. Allison
+  - O. Banerjee
+  - J. J. Beatty
+  - et al.
+  publisher: Nucl. Instrum. Meth. A 894, 47
+  date: '2018-06-21'
+  link: https://doi.org/10.1016/j.nima.2018.03.059
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1709.04536
+    link: https://arxiv.org/abs/1709.04536
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevAccelBeams.21.072901
+  type: paper
+  title: Picosecond timing of Microwave Cherenkov Impulses from High-Energy Particle
+    Showers Using Dielectric-loaded Waveguides
+  authors:
+  - P. W. Gorham
+  - J. Bynes
+  - B. Fox
+  - et al.
+  publisher: Phys. Rev. Accel. Beams 21, 072901
+  date: '2018-07-13'
+  link: https://doi.org/10.1103/PhysRevAccelBeams.21.072901
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1708.01798
+    link: https://arxiv.org/abs/1708.01798
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1142/S2251171717400025
+  type: paper
+  title: Antarctic Surface Reflectivity Measurements from the ANITA-3 and HiCal-1
+    Experiments
+  authors:
+  - P. W. Gorham
+  - P. Allison
+  - O. Banerjee
+  - et al.
+  publisher: J. Astron. Inst. 06, 1740002
+  date: '2017-04-04'
+  link: https://doi.org/10.1142/S2251171717400025
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1703.00415
+    link: https://arxiv.org/abs/1703.00415
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1016/j.nima.2017.07.009
+  type: paper
+  title: Development Toward a Ground-Based Interferometric Phased Array for Radio
+    Detection of High Energy Neutrinos
+  authors:
+  - J. Avva
+  - K. Bechtol
+  - T. Chesebro
+  - et al.
+  publisher: Nucl. Instrum. Meth. A 869, 46
+  date: '2017-10-11'
+  link: https://doi.org/10.1016/j.nima.2017.07.009
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1605.03525
+    link: https://arxiv.org/abs/1605.03525
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevLett.117.071101
+  type: paper
+  title: Characteristics of Four Upward-pointing Cosmic-ray-like Events Observed with
+    ANITA
+  authors:
+  - ANITA Collaboration
+  publisher: Phys. Rev. Lett. 117, 071101
+  date: '2016-08-08'
+  link: https://doi.org/10.1103/PhysRevLett.117.071101
+  tags:
+  - ANITA
+  buttons:
+  - type: preprint
+    text: arXiv:1603.05218
+    link: https://arxiv.org/abs/1603.05218
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/1475-7516/2016/10/028
+  type: paper
+  title: A lower bound on the number of cosmic ray events required to measure source
+    catalogue correlations
+  authors:
+  - M. Dolci
+  - A. Romero-Wolf
+  - S. Wissel
+  publisher: JCAP 10, 028
+  date: '2016-10-18'
+  link: https://doi.org/10.1088/1475-7516/2016/10/028
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1509.04356
+    link: https://arxiv.org/abs/1509.04356
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1103/PhysRevLett.116.141103
+  type: paper
+  title: Accelerator measurements of magnetically-induced radio emission from particle
+    cascades with applications to cosmic-ray air showers
+  authors:
+  - T-510 Collaboration
+  publisher: Phys. Rev. Lett. 116, 141103
+  date: '2016-04-07'
+  link: https://doi.org/10.1103/PhysRevLett.116.141103
+  tags:
+  - T-510
+  buttons:
+  - type: preprint
+    text: arXiv:1507.07296
+    link: https://arxiv.org/abs/1507.07296
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1016/j.astropartphys.2016.01.001
+  type: paper
+  title: Energy and Flux Measurements of Ultra-High Energy Cosmic Rays Observed During
+    the First ANITA Flight
+  authors:
+  - H. Schoorlemmer
+  - K. Belov
+  - A. Romero-Wolf
+  - et al.
+  publisher: Astropart. Phys. 77, 32
+  date: '2016-04-01'
+  link: https://doi.org/10.1016/j.astropartphys.2016.01.001
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1506.05396
+    link: https://arxiv.org/abs/1506.05396
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1016/j.astropartphys.2013.10.004
+  type: paper
+  title: Observation of Markarian 421 in TeV gamma rays over a 14-year time span
+  authors:
+  - V. A. Acciari
+  - T. Arlen
+  - T. Aune
+  - et al.
+  publisher: Astropart. Phys. 54, 1
+  date: '2015-06-29'
+  link: https://doi.org/10.1016/j.astropartphys.2013.10.004
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1310.8150
+    link: https://arxiv.org/abs/1310.8150
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1016/j.nima.2011.07.016
+  type: paper
+  title: The Track Imaging Cerenkov Experiment
+  authors:
+  - S. A. Wissel
+  - K. Byrum
+  - J. D. Cunningham
+  - et al.
+  publisher: Nucl. Instrum. Meth. A 659, 175
+  date: '2011-01-01'
+  link: https://doi.org/10.1016/j.nima.2011.07.016
+  tags:
+  - group-led
+  buttons:
+  - type: preprint
+    text: arXiv:1107.3272
+    link: https://arxiv.org/abs/1107.3272
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/0004-637X/738/1/25
+  type: paper
+  title: TeV and Multi-wavelength Observations of Mrk 421 in 2006-2008
+  authors:
+  - V. A. Acciari
+  - E. Aliu
+  - T. Arlen
+  - et al.
+  publisher: Astrophys. J. 738, 25
+  date: '2011-01-01'
+  link: https://doi.org/10.1088/0004-637X/738/1/25
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1106.1210
+    link: https://arxiv.org/abs/1106.1210
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/0004-637X/738/2/169
+  type: paper
+  title: Multiwavelength Observations of the VHE Blazar 1ES 2344+514
+  authors:
+  - V. A. Acciari
+  - E. Aliu
+  - T. Arlen
+  - et al.
+  publisher: Astrophys. J. 738, 169
+  date: '2011-01-01'
+  link: https://doi.org/10.1088/0004-637X/738/2/169
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1106.4594
+    link: https://arxiv.org/abs/1106.4594
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/0004-637X/720/2/1174
+  type: paper
+  title: VERITAS Search for VHE Gamma-ray Emission from Dwarf Spheroidal Galaxies
+  authors:
+  - VERITAS Collaboration
+  publisher: Astrophys. J. 720, 1174
+  date: '2010-01-01'
+  link: https://doi.org/10.1088/0004-637X/720/2/1174
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:1006.5955
+    link: https://arxiv.org/abs/1006.5955
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/0004-637X/716/1/819
+  type: paper
+  title: VERITAS 2008 - 2009 monitoring of the variable gamma-ray source M87
+  authors:
+  - VERITAS Collaboration
+  publisher: Astrophys. J. 716, 819
+  date: '2010-01-01'
+  link: https://doi.org/10.1088/0004-637X/716/1/819
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:1005.0367
+    link: https://arxiv.org/abs/1005.0367
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/2041-8205/715/1/L49
+  type: paper
+  title: The Discovery of gamma-Ray Emission From The Blazar RGB J0710+591
+  authors:
+  - V. A. Acciari
+  - E. Aliu
+  - T. Arlen
+  - et al.
+  publisher: Astrophys. J. Lett. 715, L49
+  date: '2010-01-01'
+  link: https://doi.org/10.1088/2041-8205/715/1/L49
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1005.0041
+    link: https://arxiv.org/abs/1005.0041
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/2041-8205/719/1/L69
+  type: paper
+  title: Discovery of VHE $\gamma$-ray emission from the SNR G54.1+0.3
+  authors:
+  - V. A. Acciari
+  - E. Aliu
+  - T. Arlen
+  - et al.
+  publisher: Astrophys. J. Lett. 719, L69
+  date: '2010-01-01'
+  link: https://doi.org/10.1088/2041-8205/719/1/L69
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:1005.0032
+    link: https://arxiv.org/abs/1005.0032
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/0004-637X/714/1/163
+  type: paper
+  title: Observations of the shell-type SNR Cassiopeia A at TeV energies with VERITAS
+  authors:
+  - VERITAS Collaboration
+  publisher: Astrophys. J. 714, 163
+  date: '2010-01-01'
+  link: https://doi.org/10.1088/0004-637X/714/1/163
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:1002.2974
+    link: https://arxiv.org/abs/1002.2974
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/2041-8205/708/2/L100
+  type: paper
+  title: Discovery of very high energy gamma rays from PKS 1424+240 and multiwavelength
+    constraints on its redshift
+  authors:
+  - VERITAS Collaboration
+  publisher: Astrophys. J. Lett. 708, L100
+  date: '2010-01-01'
+  link: https://doi.org/10.1088/2041-8205/708/2/L100
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:0912.0730
+    link: https://arxiv.org/abs/0912.0730
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/0004-637X/706/2/L275
+  type: paper
+  title: VERITAS Upper Limit on the VHE Emission from the Radio Galaxy NGC 1275
+  authors:
+  - VERITAS Collaboration
+  publisher: Astrophys. J. Lett. 706, L275
+  date: '2009-01-01'
+  link: https://doi.org/10.1088/0004-637X/706/2/L275
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:0911.0740
+    link: https://arxiv.org/abs/0911.0740
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1038/nature08557
+  type: paper
+  title: A connection between star formation activity and cosmic rays in the starburst
+    galaxy M 82
+  authors:
+  - V. A. Acciari
+  - E. Aliu
+  - T. Arlen
+  - et al.
+  publisher: Nature 462, 770
+  date: '2009-01-01'
+  link: https://doi.org/10.1038/nature08557
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:0911.0873
+    link: https://arxiv.org/abs/0911.0873
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/0004-637X/703/1/L6
+  type: paper
+  title: Detection of Extended VHE Gamma Ray Emission from G106.3+2.7 with VERITAS
+  authors:
+  - VERITAS Collaboration
+  publisher: Astrophys. J. Lett. 703, L6
+  date: '2009-01-01'
+  link: https://doi.org/10.1088/0004-637X/703/1/L6
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:0911.4695
+    link: https://arxiv.org/abs/0911.4695
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/0004-637X/707/1/612
+  type: paper
+  title: Multiwavelength observations of a TeV-Flare from W Comae
+  authors:
+  - AGILE Collaboration
+  publisher: Astrophys. J. 707, 612
+  date: '2009-01-01'
+  link: https://doi.org/10.1088/0004-637X/707/1/612
+  tags:
+  - AGILE
+  buttons:
+  - type: preprint
+    text: arXiv:0910.3750
+    link: https://arxiv.org/abs/0910.3750
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1126/science.1175406
+  type: paper
+  title: Radio Imaging of the Very-High-Energy Gamma-Ray Emission Region in the Central
+    Engine of a Radio Galaxy
+  authors:
+  - VERITAS Collaboration
+  publisher: Science 325, 444
+  date: '2009-01-01'
+  link: https://doi.org/10.1126/science.1175406
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:0908.0511
+    link: https://arxiv.org/abs/0908.0511
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/0004-637X/703/1/169
+  type: paper
+  title: Simultaneous Multiwavelength Observations of Markarian 421 During Outburst
+  authors:
+  - MAGIC Collaboration
+  publisher: Astrophys. J. 703, 169
+  date: '2009-01-01'
+  link: https://doi.org/10.1088/0004-637X/703/1/169
+  tags:
+  - MAGIC
+  buttons:
+  - type: preprint
+    text: arXiv:0907.3923
+    link: https://arxiv.org/abs/0907.3923
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/0004-637X/698/2/L94
+  type: paper
+  title: Evidence for long-term Gamma-ray and X-ray variability from the unidentified
+    TeV source HESS J0632+057
+  authors:
+  - VERITAS Collaboration
+  publisher: Astrophys. J. Lett. 698, L94
+  date: '2009-01-01'
+  link: https://doi.org/10.1088/0004-637X/698/2/L94
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:0905.3139
+    link: https://arxiv.org/abs/0905.3139
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/0004-637X/698/2/L133
+  type: paper
+  title: Observation of Extended VHE Emission from the Supernova Remnant IC 443 with
+    VERITAS
+  authors:
+  - VERITAS Collaboration
+  publisher: Astrophys. J. Lett. 698, L133
+  date: '2009-01-01'
+  link: https://doi.org/10.1088/0004-637X/698/2/L133
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:0905.3291
+    link: https://arxiv.org/abs/0905.3291
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/0004-637X/693/2/L104
+  type: paper
+  title: VERITAS Observations of a Very High Energy Gamma-ray Flare from the Blazar
+    3C 66A
+  authors:
+  - VERITAS Collaboration
+  publisher: Astrophys. J. Lett. 693, L104
+  date: '2009-01-01'
+  link: https://doi.org/10.1088/0004-637X/693/2/L104
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:0901.4527
+    link: https://arxiv.org/abs/0901.4527
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/0004-637X/690/2/L126
+  type: paper
+  title: Discovery of Very High-Energy Gamma-Ray Radiation from the BL Lac 1ES 0806+524
+  authors:
+  - VERITAS Collaboration
+  publisher: Astrophys. J. Lett. 690, L126
+  date: '2009-01-01'
+  link: https://doi.org/10.1088/0004-637X/690/2/L126
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:0812.0978
+    link: https://arxiv.org/abs/0812.0978
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1088/0004-637X/691/1/L13
+  type: paper
+  title: The June 2008 flare of Markarian 421 from optical to TeV energies
+  authors:
+  - AGILE Collaboration
+  publisher: Astrophys. J. Lett. 691, L13
+  date: '2009-01-01'
+  link: https://doi.org/10.1088/0004-637X/691/1/L13
+  tags:
+  - AGILE
+  buttons:
+  - type: preprint
+    text: arXiv:0812.1500
+    link: https://arxiv.org/abs/0812.1500
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1086/592244
+  type: paper
+  title: VERITAS Discovery of >200GeV Gamma-ray Emission from the Intermediate-frequency-peaked
+    BL Lac Object W Comae
+  authors:
+  - VERITAS Collaboration
+  publisher: Astrophys. J. Lett. 684, L73
+  date: '2008-01-01'
+  link: https://doi.org/10.1086/592244
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:0808.0889
+    link: https://arxiv.org/abs/0808.0889
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1086/587458
+  type: paper
+  title: Observation of gamma-ray emission from the galaxy M87 above 250 GeV with
+    VERITAS
+  authors:
+  - V. A. Acciari
+  - M. Beilicke
+  - G. Blaylock
+  - et al.
+  publisher: Astrophys. J. 679, 397
+  date: '2008-01-01'
+  link: https://doi.org/10.1086/587458
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:0802.1951
+    link: https://arxiv.org/abs/0802.1951
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.1086/587736
+  type: paper
+  title: VERITAS Observations of the gamma-Ray Binary LS I +61 303
+  authors:
+  - V. A. Acciari
+  - M. Beilicke
+  - G. Blaylock
+  - et al.
+  publisher: Astrophys. J. 679, 1427
+  date: '2008-01-01'
+  link: https://doi.org/10.1086/587736
+  tags: []
+  buttons:
+  - type: preprint
+    text: arXiv:0802.2363
+    link: https://arxiv.org/abs/0802.2363
+  plugin: inspire.py
+  file: inspire.yaml
+- id: doi:10.5194/tc-18-3433-2024
+  type: paper
+  title: 'Brief communication: Precision measurement of the index of refraction of
+    deep glacial ice at radio frequencies at Summit Station, Greenland'
+  authors:
+  - C. Welling
+  - et al.
+  - (RNO-G Collaboration)
+  publisher: The Cryosphere 18, 3433
+  date: '2024-08-01'
+  link: https://doi.org/10.5194/tc-18-3433-2024
+  tags:
+  - RNO-G
+  - group-led
+  buttons:
+  - type: preprint
+    text: arXiv:2304.06181
+    link: https://arxiv.org/abs/2304.06181
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1017/jog.2026.10133
+  type: paper
+  title: Probing the Firn Refractive Index Profile Using Antenna Response
+  authors:
+  - RNO-G Collaboration
+  publisher: J. Glaciol.
+  date: '2026-01-01'
+  link: https://doi.org/10.1017/jog.2026.10133
+  tags:
+  - RNO-G
+  buttons:
+  - type: preprint
+    text: arXiv:2504.03862
+    link: https://arxiv.org/abs/2504.03862
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1140/epjc/s10052-022-11049-7
+  type: paper
+  title: 'Snowmass white paper: beyond the standard model effects on neutrino flavor'
+  authors:
+  - "C. A. Arg\xFCelles"
+  - G. Barenboim
+  - M. Bustamante
+  - et al.
+  publisher: Eur. Phys. J. C 83, 15
+  date: '2023-01-01'
+  link: https://doi.org/10.1140/epjc/s10052-022-11049-7
+  buttons:
+  - type: preprint
+    text: arXiv:2203.10811
+    link: https://arxiv.org/abs/2203.10811
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.astropartphys.2022.102790
+  type: paper
+  title: Triboelectric backgrounds to radio-based polar ultra-high energy neutrino
+    (UHEN) experiments
+  authors:
+  - J. A. Aguilar
+  - A. Anker
+  - P. Allison
+  - et al.
+  publisher: Astropart. Phys. 145, 102790
+  date: '2023-01-01'
+  link: https://doi.org/10.1016/j.astropartphys.2022.102790
+  buttons:
+  - type: preprint
+    text: arXiv:2103.06079
+    link: https://arxiv.org/abs/2103.06079
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1103/PhysRevD.105.063025
+  type: paper
+  title: 'SLAC T-510 experiment for radio emission from particle showers: Detailed
+    simulation study and interpretation'
+  authors:
+  - K. Bechtol
+  - K. Belov
+  - K. Borch
+  - et al.
+  publisher: Phys. Rev. D 105, 063025
+  date: '2022-01-01'
+  link: https://doi.org/10.1103/PhysRevD.105.063025
+  buttons:
+  - type: preprint
+    text: arXiv:2111.04334
+    link: https://arxiv.org/abs/2111.04334
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1140/epjc/s10052-022-10034-4
+  type: paper
+  title: 'Reconstructing the neutrino energy for in-ice radio detectors: A study for
+    the Radio Neutrino Observatory Greenland (RNO-G)'
+  authors:
+  - J. A. Aguilar
+  - P. Allison
+  - J. J. Beatty
+  - et al.
+  publisher: Eur. Phys. J. C 82, 147
+  date: '2022-01-01'
+  link: https://doi.org/10.1140/epjc/s10052-022-10034-4
+  tags:
+  - RNO-G
+  buttons:
+  - type: preprint
+    text: arXiv:2107.02604
+    link: https://arxiv.org/abs/2107.02604
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1475-7516/2021/04/017
+  type: paper
+  title: A search for ultrahigh-energy neutrinos associated with astrophysical sources
+    using the third flight of ANITA
+  authors:
+  - ANITA Collaboration
+  publisher: JCAP 04, 017
+  date: '2021-01-01'
+  link: https://doi.org/10.1088/1475-7516/2021/04/017
+  tags:
+  - ANITA
+  buttons:
+  - type: preprint
+    text: arXiv:2010.02869
+    link: https://arxiv.org/abs/2010.02869
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1103/PhysRevD.103.103007
+  type: paper
+  title: Modeling in-ice radio propagation with parabolic equation methods
+  authors:
+  - S. Prohira
+  - C. Sbrocco
+  - P. Allison
+  - et al.
+  publisher: Phys. Rev. D 103, 103007
+  date: '2021-01-01'
+  link: https://doi.org/10.1103/PhysRevD.103.103007
+  buttons:
+  - type: preprint
+    text: arXiv:2011.05997
+    link: https://arxiv.org/abs/2011.05997
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1103/PhysRevD.104.102006
+  type: paper
+  title: 'The Radar Echo Telescope for Cosmic Rays: Pathfinder experiment for a next-generation
+    neutrino observatory'
+  authors:
+  - Radar Echo Telescope Collaboration
+  publisher: Phys. Rev. D 104, 102006
+  date: '2021-01-01'
+  link: https://doi.org/10.1103/PhysRevD.104.102006
+  buttons:
+  - type: preprint
+    text: arXiv:2104.00459
+    link: https://arxiv.org/abs/2104.00459
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1103/PhysRevLett.124.091101
+  type: paper
+  title: Observation of Radar Echoes From High-Energy Particle Cascades
+  authors:
+  - S. Prohira
+  - K. D. de Vries
+  - P. Allison
+  - et al.
+  publisher: Phys. Rev. Lett. 124, 091101
+  date: '2020-01-01'
+  link: https://doi.org/10.1103/PhysRevLett.124.091101
+  buttons:
+  - type: preprint
+    text: arXiv:1910.12830
+    link: https://arxiv.org/abs/1910.12830
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1103/PhysRevD.100.072003
+  type: paper
+  title: Suggestion of Coherent Radio Reflections from an Electron-Beam Induced Particle
+    Cascade
+  authors:
+  - S. Prohira
+  - K. D. de Vries
+  - D. Besson
+  - et al.
+  publisher: Phys. Rev. D 100, 072003
+  date: '2019-01-01'
+  link: https://doi.org/10.1103/PhysRevD.100.072003
+  buttons:
+  - type: preprint
+    text: arXiv:1810.09914
+    link: https://arxiv.org/abs/1810.09914
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1119/1.4811435
+  type: paper
+  title: The use of DC glow discharges as undergraduate educational tools
+  authors:
+  - S. A. Wissel
+  - A. Zwicker
+  - J. Ross
+  - S. Gershman
+  publisher: Am. J. Phys. 81, 663
+  date: '2013-01-01'
+  link: https://doi.org/10.1119/1.4811435
+  tags:
+  - group-led
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/0004-637X/726/1/43
+  type: paper
+  title: Multi-wavelength Observations of the Flaring Gamma-ray Blazar 3C 66A in 2008
+    October
+  authors:
+  - VERITAS and Fermi-LAT Collaborations
+  publisher: Astrophys. J. 726, 43
+  date: '2011-01-01'
+  link: https://doi.org/10.1088/0004-637X/726/1/43
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:1011.1053
+    link: https://arxiv.org/abs/1011.1053
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/0004-637X/700/2/1034
+  type: paper
+  title: Multiwavelength Observations of LS I +61 303 with VERITAS, Swift and RXTE
+  authors:
+  - VERITAS Collaboration
+  publisher: Astrophys. J. 700, 1034
+  date: '2009-01-01'
+  link: https://doi.org/10.1088/0004-637X/700/2/1034
+  tags:
+  - VERITAS
+  buttons:
+  - type: preprint
+    text: arXiv:0904.4422
+    link: https://arxiv.org/abs/0904.4422
+  plugin: sources.py
+  file: sources.yaml

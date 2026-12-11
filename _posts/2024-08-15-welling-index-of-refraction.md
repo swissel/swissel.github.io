@@ -1,4 +1,6 @@
 ---
+author: stephanie-wissel
+image: assets/images/gno_tent.jpg
 title: "New paper: the index of refraction of deep Greenland ice"
 tags: [paper, RNO-G]
 ---

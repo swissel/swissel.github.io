@@ -1,4 +1,5 @@
 ---
+author: stephanie-wissel
 title: "New paper: the design and flight of PUEO"
 tags: [paper, PUEO]
 ---

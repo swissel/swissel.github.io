@@ -1,4 +1,5 @@
 ---
+author: stephanie-wissel
 title: "New paper: secondary lepton production, propagation, and interactions"
 tags: [paper, theory]
 ---

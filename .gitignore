@@ -1,4 +1,13 @@
 _site
 .sass-cache
+.jekyll-cache
 .jekyll-metadata
-__pycache__/
+vendor
+debug.log
+__pycache__
+.DS_STORE
+.env*
+package.json
+package-lock.json
+yarn.lock
+node_modules

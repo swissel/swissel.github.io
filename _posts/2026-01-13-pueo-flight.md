@@ -1,4 +1,5 @@
 ---
+author: stephanie-wissel
 title: "PUEO completes its first flight over Antarctica"
 tags: [PUEO, fieldwork]
 ---

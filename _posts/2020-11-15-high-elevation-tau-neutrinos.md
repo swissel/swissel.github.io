@@ -1,4 +1,6 @@
 ---
+author: stephanie-wissel
+image: assets/images/beacon_2019-2.jpg
 title: "New paper: prospects for high-elevation radio detection of tau neutrinos"
 tags: [paper, BEACON]
 ---

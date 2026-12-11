@@ -1,4 +1,6 @@
 ---
+author: stephanie-wissel
+image: assets/images/gno_tent.jpg
 title: "RNO-G grows to seven stations"
 tags: [RNO-G, fieldwork]
 ---

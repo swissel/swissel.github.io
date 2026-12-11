@@ -1,80 +1,94 @@
 # Wissel Lab website
 
-Source for <https://swissel.github.io> (Jekyll + the Minimal Mistakes theme, served by
-GitHub Pages). Every section of the site is driven by a small data file, so routine
-updates never require touching HTML. You can edit everything directly on github.com:
-open the file, click the pencil icon, edit, and "Commit changes". The site rebuilds
-itself within a minute or two.
+Source for <https://swissel.github.io>, built with the
+[Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs)
+(LWT). You can do everything below on github.com: open a file, click the pencil
+icon, edit, and commit. GitHub Actions rebuilds the site automatically.
+
+**Tip:** make edits on a new branch and open a pull request. A bot comments on the
+PR with a link to a live preview of your changes before they go live.
 
 ## Where things live
 
-| To change…                    | Edit this file                                  |
-|-------------------------------|-------------------------------------------------|
-| Group members, photos, alumni | `_data/people.yml`                              |
-| Experiments on the home page  | `_data/experiments.yml`                         |
-| News                          | add a file to `_posts/` (see below)             |
-| Publications                  | nothing: updated automatically (see below)      |
-| Bio / career                  | `_pages/about.md`                               |
-| Top menu                      | `_data/navigation.yml`                          |
-| CV                            | replace `assets/images/swissel_CV.pdf`          |
-| Home page intro text          | `index.html`                                    |
+| To change…                     | Edit this                                             |
+|--------------------------------|-------------------------------------------------------|
+| Home page text                 | `index.md`                                            |
+| Experiments                    | `_data/experiments.yaml`                              |
+| Team members                   | one file per person in `_members/`                    |
+| Member photos                  | `assets/images/people/<file name>.jpg`                |
+| Alumni                         | `_data/alumni.yaml`                                   |
+| News                           | add a file to `_posts/`                               |
+| Publications                   | automatic (see below); tweaks in `_data/sources.yaml` |
+| Bio / career                   | `_members/stephanie-wissel.md`                        |
+| CV                             | replace `assets/images/swissel_CV.pdf`                |
+| Colors                         | `_styles/-theme.scss` (`--primary`)                   |
+| Header photo, title, links     | `_config.yaml`                                        |
 
-## People and photos
+## Team members and photos
 
-1. Upload a photo to `assets/images/people/` (on GitHub: "Add file" → "Upload files").
-   A square crop of about 400×400 px works best; name it e.g. `ryan-krebs.jpg`.
-2. In `_data/people.yml`, set that person's `photo:` to
-   `assets/images/people/ryan-krebs.jpg`.
+Each person has a file in `_members/`, e.g. `_members/ryan-krebs.md`:
 
-Anyone without a photo shows their initials. To add a group photo at the top of the
-People page, fill in `group_photo:` at the top of `_data/people.yml`.
+```yaml
+---
+name: Ryan Krebs
+image: assets/images/people/ryan-krebs.jpg
+role: postdoc            # principal-investigator, research-faculty, postdoc, phd, undergrad
+description: Postdoctoral Researcher   # optional; overrides the default role title
+aliases:
+  - R. Krebs
+---
+A short bio goes here.
+```
 
-When someone leaves, move their entry from `current:` to `alumni:` and add `next:`
-(where they went).
+**Photos:** upload a square photo (about 500×500 px) to `assets/images/people/`
+with the file name already listed in that person's `image:` line (e.g.
+`ryan-krebs.jpg`). Until then, a placeholder silhouette is shown.
+
+**Group photo:** upload it to `assets/images/people/group.jpg` and un-comment the
+figure line near the top of `team/index.md`.
+
+**When someone leaves:** delete their `_members/` file and add them to
+`_data/alumni.yaml` (with `next:` for where they went, and `inspire:` so their
+first-author papers stay highlighted).
 
 ## News posts
 
-Create a file in `_posts/` named `YYYY-MM-DD-short-title.md`:
+Add a file to `_posts/` named `YYYY-MM-DD-short-title.md`:
 
 ```markdown
 ---
 title: "New paper: something exciting"
+author: stephanie-wissel
+image: assets/images/gno_tent.jpg   # optional thumbnail
 tags: [paper, RNO-G]
 ---
 A new paper led by ... is out in *Journal*.
 
 **Paper:** A. Author *et al.*, [Journal 1, 2 (2027)](https://doi.org/...)
-· [arXiv:2701.00000](https://arxiv.org/abs/2701.00000)
 ```
-
-The four most recent posts appear on the home page; all of them are on `/news/`.
-To add an image, upload it to `assets/images/` and write
-`![description](/assets/images/file.jpg)`.
 
 ## Publications (automatic)
 
-`_data/publications.yml` is regenerated from INSPIRE-HEP every Monday by a GitHub
-Action (`.github/workflows/update-publications.yml`). It lists refereed journal articles
-(proceedings are left out) plus arXiv preprints from the last 18 months. To update right
-away, go to the **Actions** tab → **Update publications** → **Run workflow**.
+Papers are pulled from INSPIRE-HEP by `_cite/plugins/inspire.py` (settings in
+`_data/inspire.yaml`): refereed journal articles plus arXiv preprints from the last
+18 months. Conference proceedings are left out. The list is refreshed on every push,
+and every Monday a bot opens a pull request if anything new appeared. Merge it to
+publish.
 
-A paper is highlighted as **group-led** when its first author is anyone in
-`_data/people.yml` (matched on last name and first initial of `inspire_name`).
+Papers whose first author is a current member (`_members/`) or alum
+(`_data/alumni.yaml`) are tagged **group-led** and shown at the top of the
+Publications page.
 
-To adjust the list, edit `_data/publications_manual.yml`:
+Use `_data/sources.yaml` to:
+- tag a paper group-led when the first author isn't in the group (alphabetical
+  collaboration lists),
+- hide a paper (`remove: true`),
+- add a journal paper that isn't claimed on your INSPIRE profile.
 
-- `group_led:` arXiv numbers to highlight even if the first author isn't in the group
-  (e.g. alphabetical collaboration papers).
-- `exclude:` arXiv numbers or DOIs to hide.
-- `overrides:` journal details INSPIRE is missing.
-- `extra:` journal papers on ORCID that aren't claimed on INSPIRE. These are ignored
-  automatically once the paper is claimed on INSPIRE.
+Don't edit `_data/citations.yaml`; it is regenerated automatically.
 
-Don't edit `_data/publications.yml` by hand; your changes will be overwritten.
+## One-time setup (already done if the site is live)
 
-## Previewing locally (optional)
-
-```bash
-bundle install
-bundle exec jekyll serve      # then open http://localhost:4000
-```
+1. **Settings → Pages:** Source = "Deploy from a branch", Branch = `gh-pages`, `/ (root)`.
+2. **Settings → Actions → General → Workflow permissions:** "Read and write
+   permissions", and tick "Allow GitHub Actions to create and approve pull requests".

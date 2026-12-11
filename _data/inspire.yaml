@@ -1,0 +1,5 @@
+# Publications are pulled automatically from this INSPIRE-HEP profile by
+# _cite/plugins/inspire.py: refereed journal articles, plus arXiv preprints
+# from the last `preprint-months` months. Conference proceedings are skipped.
+- author: Stephanie.A.Wissel.1
+  preprint-months: 18

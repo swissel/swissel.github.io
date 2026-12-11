@@ -1,7 +1,6 @@
 ---
-layout: single
-title:  NASA Newsletter
-date:   2017-12-15 08:00:00 -0800
+author: stephanie-wissel
+title: NASA Physics of the Cosmos newsletter
 tags: [NASA, outreach] 
 ---
 
