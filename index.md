@@ -26,8 +26,7 @@ allow us to build neutrino telescopes with enormous detector volumes to balance 
 flux.
 
 Want to know more? Take a look at our experiments below, from the ice sheets of
-Greenland and Antarctica to the mountains of Argentina, where we're getting ready to
-build HERON. If you'd like to be part of it, we'd love to
+Greenland and Antarctica to the mountains of Argentina. If you'd like to be part of it, we'd love to
 [hear from you]({{ "contact" | relative_url }}).
 
 {% include section.html %}
