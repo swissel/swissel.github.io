@@ -2,52 +2,41 @@
 layout: single
 title: People
 permalink: /people/
+author_profile: false
+classes: wide
 ---
 
-Stephanie Wissel
-===============
-+ Assistant Professor, Pennsylvania State University, January 2020-present  
-+ Assistant Professor, California Polytechnic State University, 2015-present  
-  
-[Curriculum Vitae](../assets/images/swissel_CV.pdf)   \|
-[ORCiD](https://orcid.org/0000-0003-0569-6978) \|  
-[Inspire-HEP](https://labs.inspirehep.net/authors/1050673) \|  
-[Google Scholar](https://scholar.google.com/citations?user=RZAmpswAAAAJ&hl=en) \|   
-[GitHub](https://github.com/swissel) \|  
+{% comment %} Everything on this page comes from _data/people.yml {% endcomment %}
+{% assign ppl = site.data.people %}
 
+{% if ppl.group_photo.image %}
+<figure class="wl-group-photo">
+  <img src="{{ ppl.group_photo.image | relative_url }}" alt="{{ ppl.group_photo.caption | default: 'The Wissel group' }}">
+  {% if ppl.group_photo.caption %}<figcaption>{{ ppl.group_photo.caption }}</figcaption>{% endif %}
+</figure>
+{% endif %}
 
-Education
-----------
-+ Postdoctoral Researcher, UCLA, Saltzberg Group
-+ Postdoctoral Researcher, Princeton Plasma Physics Laboratory, Science Education Group
-+ Ph.D. Physics, University of Chicago, Kavli Institute for Cosmological Physics (KICP) Advisor: Scott Wakely, Thesis: [Observations of Direct Cerenkov Light in Ground-Based Telescopes and the Flux of Iron Nuclei at TeV Energies](https://search.proquest.com/docview/610057950)
+## Principal Investigator
 
-Current Group Members:
-=====================
-* Katie Carter
-* Andres Rodriguez
-* Mercedes Vasquez
-* Joe Crowley
-* Adbulraman Kauther
-* Brandon Dela Cruz
-* Max Stapel-Kalat
-* Zoe Riesen
+<div class="wl-people">
+{% include person-card.html person=ppl.pi %}
+</div>
 
-Former Group Members:
-====================
-* Sam Hopfe -- Private industry, technology
-* Jenny Smit -- Masters program, Oregon State University
-* Jaxon Stuhr -- Berkeley
-* Jacob Trevithick -- Cal Poly Masters EE, Private industry, electrical engineering
-* Corey Harris -- Masters program, University of Oregon
-* Luke Letwin -- Private industry, electrical engineering
-* Caroline Paciaroni -- Private industry, science and engineering
-* Sam Romano
-* Keith Lamy
-* Donald Hersam -- Private industry
-* Rebecca Shen
-* Alex Crawford
-* Matthew Hamlin -- Masters program, University of Washington
-* Wesley Mession -- Private industry, electrical engineering
-* Cora Karamitos
+{% for block in ppl.current %}
+## {{ block.group }}
 
+<div class="wl-people">
+{% for p in block.members %}{% include person-card.html person=p %}{% endfor %}
+</div>
+{% endfor %}
+
+## Former Group Members
+
+<ul class="wl-alumni">
+{% for a in ppl.alumni %}
+  <li>{{ a.name }}{% if a.role %} ({{ a.role }}){% endif %}{% if a.next %} — <span class="wl-alumni__next">{{ a.next }}</span>{% endif %}</li>
+{% endfor %}
+</ul>
+
+{% if site.author.email %}**Interested in joining?** Prospective graduate students and postdocs are welcome to
+[get in touch](mailto:{{ site.author.email }}).{% endif %}

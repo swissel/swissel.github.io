@@ -1,0 +1,13 @@
+{% assign pub = include.pub %}
+<li class="wl-pub{% if pub.group_led %} wl-pub--group{% endif %}">
+  <span class="wl-pub__title">
+    {% if pub.doi and pub.doi != "" %}<a href="https://doi.org/{{ pub.doi }}">{{ pub.title }}</a>
+    {% elsif pub.arxiv and pub.arxiv != "" %}<a href="https://arxiv.org/abs/{{ pub.arxiv }}">{{ pub.title }}</a>
+    {% else %}{{ pub.title }}{% endif %}
+  </span>
+  {% if pub.group_led %}<span class="wl-badge">Group-led</span>{% endif %}
+  <br>
+  <span class="wl-pub__authors">{{ pub.authors | replace: "S. A. Wissel", "<strong>S. A. Wissel</strong>" | replace: "S. Wissel", "<strong>S. Wissel</strong>" }}</span>
+  {% if pub.journal and pub.journal != "" %}<span class="wl-pub__journal"><em>{{ pub.journal }}</em> ({{ pub.year }})</span>{% endif %}
+  {% if pub.arxiv and pub.arxiv != "" %}<a class="wl-pub__arxiv" href="https://arxiv.org/abs/{{ pub.arxiv }}">arXiv:{{ pub.arxiv }}</a>{% endif %}
+</li>

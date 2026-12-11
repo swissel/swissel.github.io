@@ -1,0 +1,127 @@
+# ---------------------------------------------------------------------------
+# GROUP MEMBERS
+# This one file drives the People page, and it is also used to mark
+# group-led papers on the Publications page (see scripts/update_publications.py).
+#
+# To add someone: copy an entry, fill it in, and put their photo in
+#   assets/images/people/  (square crop, ~400x400 px, .jpg)
+# If `photo` is left blank, their initials are shown instead.
+#
+# `inspire_name` is "Lastname, Firstname" as it appears on INSPIRE-HEP.
+# When this person is the FIRST author of a paper, that paper is
+# highlighted as group-led on the Publications page.
+#
+# When someone leaves, move their entry to `alumni` and add `next:`.
+# ---------------------------------------------------------------------------
+
+# Optional photo of the whole group, shown at the top of the People page.
+group_photo:
+  image:        # e.g. assets/images/people/group_2026.jpg
+  caption:      # e.g. "The Wissel group at Penn State, fall 2026"
+
+pi:
+  name: Stephanie Wissel
+  inspire_name: Wissel, Stephanie
+  title: Associate Professor of Physics and of Astronomy & Astrophysics
+  photo: assets/images/profile.jpg
+
+current:
+  - group: Research Faculty
+    members:
+      - name: James Tutt
+        title: Associate Research Professor
+        inspire_name: Tutt, James
+        photo:
+      - name: Bei Zhou
+        title: Assistant Research Professor
+        inspire_name: Zhou, Bei
+        photo:
+      - name: Austin Cummings
+        title: Assistant Research Professor
+        inspire_name: Cummings, Austin
+        photo:
+
+  - group: Postdoctoral Researchers
+    members:
+      - name: Christoph Welling
+        title: Postdoctoral Researcher
+        inspire_name: Welling, Christoph
+        photo:
+      - name: Ryan Krebs
+        title: Postdoctoral Researcher
+        inspire_name: Krebs, Ryan
+        photo:
+
+  - group: Graduate Students
+    members:
+      - name: Yuchieh Ku
+        title: Graduate Student
+        inspire_name: Ku, Yuchieh
+        photo:
+      - name: Dana Kullgren
+        title: Graduate Student
+        inspire_name: Kullgren, Dana
+        photo:
+      - name: Julien Alfaro
+        title: Graduate Student
+        inspire_name: Alfaro, Julien
+        photo:
+      - name: Juncheng Huang
+        title: Graduate Student
+        inspire_name: Huang, Juncheng
+        photo:
+      - name: Xiyuan Cheng
+        title: Graduate Student
+        inspire_name: Cheng, Xiyuan
+        photo:
+
+  # - group: Undergraduate Researchers
+  #   members:
+  #     - name:
+  #       title: Undergraduate Researcher
+  #       photo:
+
+# Former members. `next` is where they went (optional).
+alumni:
+  - name: Andrew Zeolla
+    inspire_name: Zeolla, Andrew
+    role: Graduate Student
+    next:
+  - name: Zoe Riesen
+  - name: Max Stapel-Kalat
+  - name: Joe Crowley
+  - name: Abdulrahman Kauther
+  - name: Andres Rodriguez
+  - name: Katie Carter
+  - name: Sam Keechler
+  - name: Jissell Jose
+  - name: Miclaine Entman
+  - name: Mercedes Vasquez
+  - name: Brandon Dela Cruz
+  - name: Sam Hopfe
+    next: Private industry, technology
+  - name: Jenny Smit
+    next: Master's program, Oregon State University
+  - name: Jaxon Stuhr
+    next: UC Berkeley
+  - name: Jacob Trevithick
+    next: Cal Poly M.S. in Electrical Engineering; private industry
+  - name: Corey Harris
+    next: Master's program, University of Oregon
+  - name: Luke Letwin
+    next: Private industry, electrical engineering
+  - name: Caroline Paciaroni
+    next: Private industry, science and engineering
+  - name: Sam Romano
+  - name: Keith Lamy
+    next: Private industry, engineering
+  - name: Donald Hersam
+    next: Private industry
+  - name: Rebecca Shen
+  - name: Alex Crawford
+  - name: Matthew Hamlin
+    next: Master's program, University of Washington
+  - name: Wesley Messino
+    next: Private industry, electrical engineering
+  - name: Cora Karamitos
+    next: Physics teacher, Paso Robles, CA
