@@ -62,6 +62,8 @@ sass:
 include:
   - _styles
   - _scripts
+  # tells GitHub Pages to serve the built site as-is (keeps _styles/ and _scripts/)
+  - .nojekyll
 
 # force jekyll to exclude certain files/folders
 exclude:
