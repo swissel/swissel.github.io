@@ -343,12 +343,13 @@
   link: https://doi.org/10.1088/1748-0221/20/04/P04015
   tags:
   - RNO-G
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:2411.12922
     link: https://arxiv.org/abs/2411.12922
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1140/epjs/s11734-025-01708-7
   type: paper
   title: 'Askaryan Radio Array: searching for the highest energy neutrinos'
@@ -395,13 +396,14 @@
   publisher: Phys. Rev. D 110, 063004
   date: '2024-09-03'
   link: https://doi.org/10.1103/PhysRevD.110.063004
-  tags: []
+  tags:
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:2406.19440
     link: https://arxiv.org/abs/2406.19440
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1016/j.astropartphys.2024.103024
   type: paper
   title: Solar flare observations with the Radio Neutrino Observatory Greenland (RNO-G)
@@ -477,8 +479,8 @@
   - type: preprint
     text: arXiv:2303.04170
     link: https://arxiv.org/abs/2303.04170
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1088/1475-7516/2023/01/041
   type: paper
   title: Neutrino propagation in the Earth and emerging charged leptons with nuPyProp
@@ -525,13 +527,15 @@
   publisher: Nucl. Instrum. Meth. A 1048, 167889
   date: '2022-12-09'
   link: https://doi.org/10.1016/j.nima.2022.167889
-  tags: []
+  tags:
+  - BEACON
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:2206.09660
     link: https://arxiv.org/abs/2206.09660
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1016/j.jheap.2022.08.001
   type: paper
   title: 'High-energy and ultra-high-energy neutrinos: A Snowmass white paper'
@@ -543,13 +547,14 @@
   publisher: JHEAp 36, 158
   date: '2022-11-01'
   link: https://doi.org/10.1016/j.jheap.2022.08.001
-  tags: []
+  tags:
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:2203.08096
     link: https://arxiv.org/abs/2203.08096
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1088/1361-6471/ac89d2
   type: paper
   title: 'Tau neutrinos in the next decade: from GeV to EeV'
@@ -561,13 +566,14 @@
   publisher: J. Phys. G 49, 110501
   date: '2022-10-11'
   link: https://doi.org/10.1088/1361-6471/ac89d2
-  tags: []
+  tags:
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:2203.05591
     link: https://arxiv.org/abs/2203.05591
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1103/PhysRevD.105.122006
   type: paper
   title: Low-threshold ultrahigh-energy neutrino search with the Askaryan Radio Array
@@ -614,12 +620,13 @@
   link: https://doi.org/10.1103/PhysRevD.105.042001
   tags:
   - ANITA
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:2112.07069
     link: https://arxiv.org/abs/2112.07069
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1103/PhysRevD.108.102002
   type: paper
   title: Using evolutionary algorithms to design antennas with greater sensitivity
@@ -651,12 +658,13 @@
   link: https://doi.org/10.1088/1748-0221/16/03/P03025
   tags:
   - RNO-G
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:2010.12279
     link: https://arxiv.org/abs/2010.12279
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1088/1748-0221/16/08/P08035
   type: paper
   title: 'The Payload for Ultrahigh Energy Observations (PUEO): a white paper'
@@ -667,12 +675,13 @@
   link: https://doi.org/10.1088/1748-0221/16/08/P08035
   tags:
   - PUEO
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:2010.02892
     link: https://arxiv.org/abs/2010.02892
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1088/1475-7516/2021/04/016
   type: paper
   title: Experimental tests of sub-surface reflectors as an explanation for the ANITA
@@ -809,12 +818,13 @@
   link: https://doi.org/10.1088/1748-0221/14/08/P08011
   tags:
   - ANITA
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:1903.11043
     link: https://arxiv.org/abs/1903.11043
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: arxiv:1903.04333
   type: paper
   title: Fundamental Physics with High-Energy Cosmic Neutrinos
@@ -826,13 +836,14 @@
   publisher: Bull. Am. Astron. Soc. 51, 215
   date: '2019-01-01'
   link: https://arxiv.org/abs/1903.04333
-  tags: []
+  tags:
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:1903.04333
     link: https://arxiv.org/abs/1903.04333
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: arxiv:1903.04334
   type: paper
   title: Astrophysics Uniquely Enabled by Observations of High-Energy Cosmic Neutrinos
@@ -880,13 +891,14 @@
   publisher: Phys. Rev. D 99, 063011
   date: '2019-03-19'
   link: https://doi.org/10.1103/PhysRevD.99.063011
-  tags: []
+  tags:
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:1811.07261
     link: https://arxiv.org/abs/1811.07261
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1016/j.nima.2019.01.067
   type: paper
   title: Design and performance of an interferometric trigger array for radio detection
@@ -916,12 +928,13 @@
   link: https://doi.org/10.1103/PhysRevD.98.022009
   tags:
   - VERITAS
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:1807.08010
     link: https://arxiv.org/abs/1807.08010
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1103/PhysRevD.98.043010
   type: paper
   title: Measurements and Modeling of Near-Surface Radio Propagation in Glacial Ice
@@ -934,13 +947,14 @@
   publisher: Phys. Rev. D 98, 043010
   date: '2018-08-13'
   link: https://doi.org/10.1103/PhysRevD.98.043010
-  tags: []
+  tags:
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:1805.12576
     link: https://arxiv.org/abs/1805.12576
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1103/PhysRevLett.121.161102
   type: paper
   title: Observation of an Unusual Upward-going Cosmic-ray-like Event in the Third
@@ -952,12 +966,13 @@
   link: https://doi.org/10.1103/PhysRevLett.121.161102
   tags:
   - ANITA
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:1803.05088
     link: https://arxiv.org/abs/1803.05088
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1103/PhysRevD.98.022001
   type: paper
   title: Constraints on the diffuse high-energy neutrino flux from the third flight
@@ -1100,13 +1115,14 @@
   publisher: Nucl. Instrum. Meth. A 869, 46
   date: '2017-10-11'
   link: https://doi.org/10.1016/j.nima.2017.07.009
-  tags: []
+  tags:
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:1605.03525
     link: https://arxiv.org/abs/1605.03525
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1103/PhysRevLett.117.071101
   type: paper
   title: Characteristics of Four Upward-pointing Cosmic-ray-like Events Observed with
@@ -1135,13 +1151,14 @@
   publisher: JCAP 10, 028
   date: '2016-10-18'
   link: https://doi.org/10.1088/1475-7516/2016/10/028
-  tags: []
+  tags:
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:1509.04356
     link: https://arxiv.org/abs/1509.04356
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1103/PhysRevLett.116.141103
   type: paper
   title: Accelerator measurements of magnetically-induced radio emission from particle
@@ -1153,12 +1170,13 @@
   link: https://doi.org/10.1103/PhysRevLett.116.141103
   tags:
   - T-510
+  - group-led
   buttons:
   - type: preprint
     text: arXiv:1507.07296
     link: https://arxiv.org/abs/1507.07296
-  plugin: inspire.py
-  file: inspire.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1016/j.astropartphys.2016.01.001
   type: paper
   title: Energy and Flux Measurements of Ultra-High Energy Cosmic Rays Observed During
@@ -1589,6 +1607,46 @@
     link: https://arxiv.org/abs/0802.2363
   plugin: inspire.py
   file: inspire.yaml
+- id: doi:10.1103/PhysRevD.105.063025
+  tags:
+  - T-510
+  - group-led
+  plugin: sources.py
+  file: sources.yaml
+  type: paper
+  title: 'SLAC T-510 experiment for radio emission from particle showers: Detailed
+    simulation study and interpretation'
+  authors:
+  - K. Bechtol
+  - K. Belov
+  - K. Borch
+  - et al.
+  publisher: Phys. Rev. D 105, 063025
+  date: '2022-01-01'
+  link: https://doi.org/10.1103/PhysRevD.105.063025
+  buttons:
+  - type: preprint
+    text: arXiv:2111.04334
+    link: https://arxiv.org/abs/2111.04334
+- id: doi:10.1103/PhysRevLett.124.091101
+  tags:
+  - group-led
+  plugin: sources.py
+  file: sources.yaml
+  type: paper
+  title: Observation of Radar Echoes From High-Energy Particle Cascades
+  authors:
+  - S. Prohira
+  - K. D. de Vries
+  - P. Allison
+  - et al.
+  publisher: Phys. Rev. Lett. 124, 091101
+  date: '2020-01-01'
+  link: https://doi.org/10.1103/PhysRevLett.124.091101
+  buttons:
+  - type: preprint
+    text: arXiv:1910.12830
+    link: https://arxiv.org/abs/1910.12830
 - id: doi:10.5194/tc-18-3433-2024
   type: paper
   title: 'Brief communication: Precision measurement of the index of refraction of
@@ -1660,24 +1718,6 @@
     link: https://arxiv.org/abs/2103.06079
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.1103/PhysRevD.105.063025
-  type: paper
-  title: 'SLAC T-510 experiment for radio emission from particle showers: Detailed
-    simulation study and interpretation'
-  authors:
-  - K. Bechtol
-  - K. Belov
-  - K. Borch
-  - et al.
-  publisher: Phys. Rev. D 105, 063025
-  date: '2022-01-01'
-  link: https://doi.org/10.1103/PhysRevD.105.063025
-  buttons:
-  - type: preprint
-    text: arXiv:2111.04334
-    link: https://arxiv.org/abs/2111.04334
-  plugin: sources.py
-  file: sources.yaml
 - id: doi:10.1140/epjc/s10052-022-10034-4
   type: paper
   title: 'Reconstructing the neutrino energy for in-ice radio detectors: A study for
@@ -1745,23 +1785,6 @@
   - type: preprint
     text: arXiv:2104.00459
     link: https://arxiv.org/abs/2104.00459
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.1103/PhysRevLett.124.091101
-  type: paper
-  title: Observation of Radar Echoes From High-Energy Particle Cascades
-  authors:
-  - S. Prohira
-  - K. D. de Vries
-  - P. Allison
-  - et al.
-  publisher: Phys. Rev. Lett. 124, 091101
-  date: '2020-01-01'
-  link: https://doi.org/10.1103/PhysRevLett.124.091101
-  buttons:
-  - type: preprint
-    text: arXiv:1910.12830
-    link: https://arxiv.org/abs/1910.12830
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1103/PhysRevD.100.072003
