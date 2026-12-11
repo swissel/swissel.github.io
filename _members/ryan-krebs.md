@@ -6,4 +6,5 @@ aliases:
   - R. Krebs
 ---
 
-<!-- A short bio and research interests go here. -->
+Ryan received his Ph.D. from Penn State in August 2026. His work on RNO-G includes
+the beamformed trigger.
