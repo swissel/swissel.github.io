@@ -53,6 +53,8 @@
     above 10 PeV. Much of what we learn building RNO-G in Greenland feeds straight into its design, and
     our group contributes to the radio array.
   link_text: IceCube-Gen2 website
+  image: https://res.cloudinary.com/icecube/images/q_auto/v1669229550/IceCube-Gen2/IceCube-Gen2/IceCube-Gen2.png?_i=AA
+  image_alt: Illustration of the IceCube-Gen2 observatory at the South Pole
 - title: PBR
   subtitle: POEMMA-Balloon with Radio
   status: Planned balloon flight from Wanaka, New Zealand, in 2028
