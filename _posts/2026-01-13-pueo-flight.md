@@ -16,7 +16,7 @@ PUEO is the successor to ANITA, and its new trigger and bigger antenna array mak
 far more sensitive to neutrinos above 1 EeV. Our group led PUEO's Low Frequency
 Instrument and its ground calibration, and now the fun part begins: digging into the data.
 
-Read more from [NASA](https://science.nasa.gov/science-research/science-enabling-technology/new-instrument-used-antarctic-ice-sheet-to-probe-extreme-universe/)
+Read more from [NASA](https://science.nasa.gov/science-research/science-enabling-technology/new-instrument-used-antarctic-ice-sheet-to-probe-extreme-universe/),
 the [PUEO website](https://pueo.uchicago.edu/), and [UChicago News](https://news.uchicago.edu/story/antarctica-balloon-lands-after-23-day-search-particles-outer-space).
 
 {% include figure.html image="assets/images/experiments/pueo-launch.jpg" caption="PUEO on the launch vehicle at McMurdo Station, with its balloon filling behind it." %}
