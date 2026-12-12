@@ -13,5 +13,9 @@
     <div class="experiment-subtitle">{{ x.subtitle }}</div>
     {% if x.status %}<div class="experiment-status">{{ x.status }}</div>{% endif %}
     {% unless include.compact %}{{ x.description | markdownify }}{% endunless %}
+    {% if x.link %}
+      {% assign link_text = x.link_text | default: "Website" %}
+      {% include button.html link=x.link text=link_text icon="fa-solid fa-arrow-up-right-from-square" flip=true style="bare" %}
+    {% endif %}
   </div>
 </div>
