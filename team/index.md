@@ -53,7 +53,7 @@ uncomment the figure below.
 
 <ul class="alumni">
 {% for a in people %}
-  <li>{% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% if a.years %} ({{ a.years }}){% endif %}{% if a.next %} — <span class="alumni-next">{{ a.next }}</span>{% endif %}</li>
+  <li>{% if a.url %}{% if a.url contains "://" %}{% assign href = a.url %}{% else %}{% assign href = a.url | relative_url %}{% endif %}<a href="{{ href }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% if a.years %} ({{ a.years }}){% endif %}{% if a.next %} — <span class="alumni-next">{{ a.next }}</span>{% endif %}</li>
 {% endfor %}
 </ul>
 {% endif %}
