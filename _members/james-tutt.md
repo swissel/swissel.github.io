@@ -2,7 +2,7 @@
 name: James Tutt
 image: assets/images/people/james-tutt.jpg
 role: research-faculty
-description: Associate Research Professor
+description: Research Professor
 aliases:
   - J. Tutt
   - J. H. Tutt
