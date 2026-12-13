@@ -44,7 +44,7 @@ uncomment the figure below.
 
 ## Former group members
 
-{% assign groups = "postdoc|Postdoctoral researchers,phd|Ph.D. graduates,other|Students and researchers" | split: "," %}
+{% assign groups = "postdoc|Postdoctoral researchers,phd|Graduate students,other|Undergraduate students" | split: "," %}
 {% for g in groups %}
 {% assign parts = g | split: "|" %}
 {% assign people = site.data.alumni | where: "type", parts[0] %}
