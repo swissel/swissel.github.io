@@ -29,6 +29,13 @@ Want to know more? Take a look at our experiments below, from the ice sheets of
 Greenland and Antarctica to the mountains of Argentina. If you'd like to be part of it, we'd love to
 [hear from you]({{ "contact" | relative_url }}).
 
+{%
+  include figure.html
+  image="assets/images/pueo-penguin.jpg"
+  caption="An emperor penguin stops by while PUEO waits on its launch vehicle near McMurdo Station, Antarctica."
+  width="100%"
+%}
+
 {% include section.html %}
 
 ## Experiments
