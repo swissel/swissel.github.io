@@ -1,6 +1,6 @@
 ---
 name: Stephanie Wissel
-image: assets/images/profile.jpg
+image: assets/images/people/stephanie-wissel.jpg
 role: principal-investigator
 description: Associate Professor
 aliases:

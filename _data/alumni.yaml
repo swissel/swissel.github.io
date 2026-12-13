@@ -1,5 +1,5 @@
 # Former group members, listed on the Team page.
-# type: postdoc, phd, or other. `years`, `next` (where they went) and `url`
+# type: postdoc, phd (shown as Graduate students), or other (shown as Undergraduate students). `years`, `next` (where they went) and `url`
 # (their website) are optional. `inspire` is their name as it appears on
 # INSPIRE-HEP ("Last, First"); papers they first-authored are tagged group-led.
 - name: Marco Muzio
@@ -20,17 +20,23 @@
   next: Assistant Professor, The Ohio State University
   url: https://physics.osu.edu/people/hughes.525
   inspire: Hughes, Kaeli
+- name: Ryan Krebs
+  type: phd
+  years: Ph.D. 2026
+  next: Postdoctoral Researcher in our group
+  url: members/ryan-krebs.html
 - name: Bryan Hendricks
   type: phd
   years: Ph.D. 2026
   url: https://igc.psu.edu/people/bio/blh5615/
   inspire: Hendricks, Bryan
 - name: Hannah Grzybowski
-  type: other
+  type: phd
   years: 2023–2025
 - name: Andrew Zeolla
   type: phd
   years: Ph.D. 2025
+  next: Postdoctoral Researcher, Institut d'Astrophysique de Paris (IAP)
   url: https://igc.psu.edu/people/bio/avz5228/
   inspire: Zeolla, Andrew
 - name: Zoe Riesen

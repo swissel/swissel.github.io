@@ -2,8 +2,9 @@
 {% assign x = include.experiment %}
 <div class="experiment" {% if x.image %}data-image{% endif %} id="{{ x.title | slugify }}">
   {% if x.image %}
+    {% if x.image contains "://" %}{% assign img = x.image %}{% else %}{% assign img = x.image | relative_url | uri_escape %}{% endif %}
     <a class="experiment-image" {% if x.link %}href="{{ x.link }}"{% endif %}>
-      <img src="{{ x.image | relative_url | uri_escape }}" alt="{{ x.image_alt | default: x.title }}" loading="lazy">
+      <img src="{{ img }}" alt="{{ x.image_alt | default: x.title }}" loading="lazy">
     </a>
   {% endif %}
   <div class="experiment-text">
@@ -13,5 +14,9 @@
     <div class="experiment-subtitle">{{ x.subtitle }}</div>
     {% if x.status %}<div class="experiment-status">{{ x.status }}</div>{% endif %}
     {% unless include.compact %}{{ x.description | markdownify }}{% endunless %}
+    {% if x.link %}
+      {% assign link_text = x.link_text | default: "Website" %}
+      {% include button.html link=x.link text=link_text icon="fa-solid fa-arrow-up-right-from-square" flip=true style="bare" %}
+    {% endif %}
   </div>
 </div>
