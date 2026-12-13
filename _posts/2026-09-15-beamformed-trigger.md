@@ -1,6 +1,5 @@
 ---
 author: stephanie-wissel
-image: assets/images/gno_tent.jpg
 title: "New paper: the beamformed trigger of RNO-G"
 tags: [paper, RNO-G]
 ---

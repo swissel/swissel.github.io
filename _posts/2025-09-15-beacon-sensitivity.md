@@ -1,6 +1,5 @@
 ---
 author: stephanie-wissel
-image: assets/images/beacon_2019-2.jpg
 title: "New paper: the sensitivity of BEACON to ultra-high-energy neutrinos"
 tags: [paper, BEACON]
 ---

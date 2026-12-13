@@ -1,6 +1,5 @@
 ---
 author: stephanie-wissel
-image: assets/images/beacon_2019.jpg
 title: "HERON awarded an ERC Synergy Grant"
 tags: [HERON, funding]
 ---

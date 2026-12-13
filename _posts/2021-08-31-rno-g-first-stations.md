@@ -1,6 +1,5 @@
 ---
 author: stephanie-wissel
-image: assets/images/gno_tent.jpg
 title: "RNO-G deploys its first stations in Greenland"
 tags: [RNO-G, fieldwork]
 ---

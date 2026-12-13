@@ -57,6 +57,8 @@
 - title: PBR
   subtitle: POEMMA-Balloon with Radio
   status: Planned balloon flight from Wanaka, New Zealand, in 2028
+  image: assets/images/experiments/pbr-antenna-test.jpg
+  image_alt: Radio testing for PBR in an anechoic chamber
   link: https://arxiv.org/abs/2601.19997
   description: PBR is a NASA balloon mission that will fly for weeks over the Southern Ocean, and a stepping
     stone toward the POEMMA space mission. It carries a wide-field telescope and a radio instrument side
