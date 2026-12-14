@@ -9,9 +9,7 @@ redirect_from:
 
 # {% include icon.html icon="fa-solid fa-users" %}Team
 
-We're physicists, engineers, and students who like building things and taking them
-to some of the coldest places on Earth, and now to the mountains of Argentina for
-HERON. Click on anyone to learn more about them.
+Learn more about the great group of people in the Wissel Lab.
 
 {% comment %}
 To show a group photo, upload it (e.g. assets/images/people/group.jpg) and
@@ -37,7 +35,8 @@ uncomment the figure below.
 
 {% include list.html data="members" component="portrait" filter="role == 'phd'" %}
 
-{% comment %} Add an "## Undergraduate Researchers" heading here when there are undergrads (role: undergrad). {% endcomment %}
+## Undergraduate Researchers
+
 {% include list.html data="members" component="portrait" filter="role == 'undergrad'" %}
 
 {% include section.html %}
@@ -53,7 +52,7 @@ uncomment the figure below.
 
 <ul class="alumni">
 {% for a in people %}
-  <li>{% if a.url %}{% if a.url contains "://" %}{% assign href = a.url %}{% else %}{% assign href = a.url | relative_url %}{% endif %}<a href="{{ href }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% if a.years %} ({{ a.years }}){% endif %}{% if a.next %} — <span class="alumni-next">{{ a.next }}</span>{% endif %}</li>
+  <li>{% if a.url %}{% if a.url contains "://" %}{% assign href = a.url %}{% else %}{% assign href = a.url | relative_url %}{% endif %}<a href="{{ href }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% if a.years %} ({{ a.years }}){% endif %}{% if a.role %} ({{ a.role }}){% endif %}{% if a.next %} — <span class="alumni-next">{{ a.next }}</span>{% endif %}</li>
 {% endfor %}
 </ul>
 {% endif %}
