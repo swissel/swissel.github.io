@@ -41,14 +41,14 @@
     Instrument and ground calibration systems, and we're now analyzing the flight data.
 - title: IceCube-Gen2
   subtitle: IceCube-Gen2 Radio Array
-  status: In design · RNO-G is the testbed
+  status: In design · RNO-G is a testbed
   image: https://res.cloudinary.com/icecube/images/q_auto/v1669229550/IceCube-Gen2/IceCube-Gen2/IceCube-Gen2.png?_i=AA
   image_alt: Illustration of the IceCube-Gen2 observatory at the South Pole
   link: https://icecube-gen2.wisc.edu/
   link_text: IceCube-Gen2 website
   description: 'IceCube-Gen2 is the next generation of the IceCube Neutrino Observatory at the South Pole.
     Its radio array will cover more than 500 km² of Antarctic ice to reach neutrinos above 10 PeV. RNO-G
-    is the testbed: what we learn in Greenland goes directly into the Gen2 design. Our group is leading the development of the radio array.'
+    is a testbed: what we learn in Greenland goes directly into the Gen2 design. Our group is leading the development of the radio array.'
 - title: PBR
   subtitle: POEMMA-Balloon with Radio
   status: Planned balloon flight from Wanaka, New Zealand, in 2028
