@@ -8,61 +8,55 @@
   image: assets/images/experiments/rno-g-station.jpg
   image_alt: An RNO-G station on the Greenland ice sheet near Summit Station
   link: https://radio.uchicago.edu/
-  description: Picture a field of antennas buried in the ice near the top of Greenland, running on sunshine
-    and listening for neutrinos. That's RNO-G, the first in-ice radio neutrino detector in the Northern
-    Hemisphere. Each station keeps watch over about a cubic kilometer of ice, waiting for the faint radio
-    flash a neutrino makes when it hits. Twelve stations are running now, and every summer we go back
-    to add more, building toward 35. Our group leads the U.S. side of RNO-G and works on everything from
-    building the hardware, to installing it on the ice, to analyzing the data.
   link_text: RNO-G website
+  description: 'RNO-G is the first in-ice radio neutrino detector in the Northern Hemisphere, built near
+    Summit Station on the Greenland ice sheet. Each solar-powered station watches about a cubic kilometer
+    of ice for the radio flash of a neutrino interaction. Twelve stations are running, and we add more
+    every summer on the way to 35. Our group leads the U.S. side of RNO-G: we build hardware, deploy it
+    on the ice, and analyze the data.'
 - title: HERON
   subtitle: Hybrid Elevated Radio Observatory for Neutrinos
   status: Funded by an ERC Synergy Grant in 2025 · now in design
   image: assets/images/beacon_2019.jpg
   image_alt: The BEACON prototype at White Mountain Research Station, California
   link: https://cordis.europa.eu/project/id/101224841
-  description: 'Some tau neutrinos skim through the Earth, pop out as a different particle, and set off
-    an upward-going shower in the air. HERON will watch for them from a mountain range overlooking a valley
-    in San Juan province, Argentina, a radio-quiet site that makes an ideal neutrino detector. It brings
-    together two approaches we and our partners have tested: compact phased-array stations like our BEACON
-    prototype at White Mountain, California, plus a wide spread of individual antennas like those used
-    by GRAND. HERON is a partnership between Penn State, IAP/CNRS, Sorbonne Université, and the Universidade
-    de Santiago de Compostela, working with colleagues in Argentina. Our group is designing and building
-    the phased-array stations, so there are lots of opportunities for students and postdocs to get involved,
-    from the lab at Penn State to the mountains of Argentina. [Get in touch](/contact/) if you''re interested!'
   link_text: HERON on the ERC project site
+  description: HERON will search for tau neutrinos that skim the Earth and emerge as upward-going air
+    showers. From a mountain overlooking a valley in San Juan province, Argentina, a radio-quiet site,
+    it combines compact phased-array stations, like our BEACON prototype at White Mountain, California,
+    with a wide array of individual antennas like those used by GRAND. HERON is a partnership between
+    Penn State, IAP/CNRS, Sorbonne Université, and the Universidade de Santiago de Compostela, together
+    with colleagues in Argentina. Our group is designing and building the phased-array stations.
 - title: PUEO
   subtitle: Payload for Ultrahigh Energy Observations
   status: Flew Dec 2025 – Jan 2026 · now digging into the data
   image: assets/images/experiments/pueo-launch.jpg
   image_alt: PUEO on the launch vehicle at McMurdo Station, with its balloon inflating behind it
   link: https://pueo.uchicago.edu/
-  description: What better way to watch the whole Antarctic ice sheet than from 120,000 feet up? PUEO
-    is a NASA balloon mission and the successor to ANITA. It launched from McMurdo Station in December
-    2025, circled Antarctica for 23 days, and brought home more than 50 TB of data. A smarter trigger
-    makes it far more sensitive than ANITA was. Our group leads PUEO's Low Frequency Instrument and its
-    ground calibration systems, and we're now working through the flight data.
   link_text: PUEO website
+  description: PUEO is a NASA balloon mission and the successor to ANITA. From 120,000 feet, it watches
+    the entire Antarctic ice sheet for radio signals from neutrinos. It launched from McMurdo Station
+    in December 2025, circled Antarctica for 23 days, and brought home more than 50 TB of data. A new
+    phased-array trigger makes it far more sensitive than ANITA. Our group leads PUEO's Low Frequency
+    Instrument and ground calibration systems, and we're now analyzing the flight data.
 - title: IceCube-Gen2
   subtitle: IceCube-Gen2 Radio Array
-  status: In design · RNO-G is the testbed
-  link: https://icecube-gen2.wisc.edu/
-  description: IceCube-Gen2 is the next generation of the IceCube neutrino observatory at the South Pole.
-    Its radio array will spread across more than 500 km² of Antarctic ice to reach the very highest energies,
-    above 10 PeV. Much of what we learn building RNO-G in Greenland feeds straight into its design, and
-    our group contributes to the radio array.
-  link_text: IceCube-Gen2 website
+  status: In design · RNO-G is a testbed
   image: https://res.cloudinary.com/icecube/images/q_auto/v1669229550/IceCube-Gen2/IceCube-Gen2/IceCube-Gen2.png?_i=AA
   image_alt: Illustration of the IceCube-Gen2 observatory at the South Pole
+  link: https://icecube-gen2.wisc.edu/
+  link_text: IceCube-Gen2 website
+  description: 'IceCube-Gen2 is the next generation of the IceCube Neutrino Observatory at the South Pole.
+    Its radio array will cover more than 500 km² of Antarctic ice to reach neutrinos above 10 PeV. RNO-G
+    is a testbed: what we learn in Greenland goes directly into the Gen2 design. Our group is leading the development of the radio array.'
 - title: PBR
   subtitle: POEMMA-Balloon with Radio
   status: Planned balloon flight from Wanaka, New Zealand, in 2028
   image: assets/images/experiments/pbr-antenna-test.jpg
   image_alt: Radio testing for PBR in an anechoic chamber
   link: https://arxiv.org/abs/2601.19997
-  description: PBR is a NASA balloon mission that will fly for weeks over the Southern Ocean, and a stepping
-    stone toward the POEMMA space mission. It carries a wide-field telescope and a radio instrument side
-    by side, so it can catch cosmic-ray air showers in both light and radio at once. It can also turn
-    to look for neutrinos when other observatories send out an alert. Our group contributes to PBR's radio
-    instrument.
   link_text: PBR overview paper
+  description: PBR is a NASA balloon mission that will fly for weeks over the Southern Ocean, a pathfinder
+    for the POEMMA space mission. It carries a wide-field optical telescope and a radio instrument side
+    by side to measure cosmic-ray air showers in both at once, and it can point toward transient alerts
+    from other observatories to search for neutrinos. Our group contributes to the radio instrument.

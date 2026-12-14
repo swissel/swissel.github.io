@@ -70,7 +70,7 @@ Greenland and Antarctica to the mountains of Argentina. If you'd like to be part
 
 {% capture text %}
 We're a group of research faculty, postdocs, and graduate students who build
-instruments, spend summers on the ice (and soon in the mountains of Argentina), and
+instruments, spend summers on the ice (and in the mountains of Argentina), and
 dig through the data looking for the rarest particles in the universe.
 
 {%
