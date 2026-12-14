@@ -48,8 +48,7 @@
   link_text: IceCube-Gen2 website
   description: 'IceCube-Gen2 is the next generation of the IceCube Neutrino Observatory at the South Pole.
     Its radio array will cover more than 500 km² of Antarctic ice to reach neutrinos above 10 PeV. RNO-G
-    is the testbed: what we learn in Greenland goes directly into the Gen2 design. Our group contributes
-    to the radio array.'
+    is the testbed: what we learn in Greenland goes directly into the Gen2 design. Our group is leading the development of the radio array.'
 - title: PBR
   subtitle: POEMMA-Balloon with Radio
   status: Planned balloon flight from Wanaka, New Zealand, in 2028
