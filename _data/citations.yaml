@@ -5,12 +5,12 @@
   title: A data-driven absolute amplitude calibration for the Radio Neutrino Observatory
     Greenland (RNO-G)
   authors:
-  - RNO-G Collaboration
+  - RNO Collaboration
   publisher: arXiv preprint
   date: '2026-11-23'
   link: https://arxiv.org/abs/2611.30977
   tags:
-  - RNO-G
+  - RNO
   buttons:
   - type: preprint
     text: arXiv:2611.30977
